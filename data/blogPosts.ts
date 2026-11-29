@@ -2612,6 +2612,123 @@ const baseBlogPosts: BlogPost[] = [
       <p>Download Relico now and start discovering the hidden value in your treasures.</p>
       <p><a href="https://apps.apple.com/app/apple-store/id6755323659?pt=127969199&ct=relico-landing&mt=8">Download on the App Store</a> | <a href="https://play.google.com/store/apps/details?id=com.circularx.antiqueidapp&pcampaignid=web_share">Get it on Google Play</a></p>
     `
+  },
+  {
+    id: "18",
+    title: "British Silver Date Letters Explained: How to Date Hallmarked Silver",
+    slug: "british-silver-date-letters-how-to-date-hallmarked-silver",
+    excerpt: "Learn to read British silver date letters. Includes the five hallmarks, London cycle table, assay office marks, common dating mistakes, value and FAQ.",
+    author: "Relico Editorial Team",
+    date: "November 29, 2026",
+    readTime: "8 min read",
+    category: "Silver",
+    imageUrl: "https://images.unsplash.com/photo-1466027397211-20d0f2449a3f?q=80&w=3218&auto=format&fit=crop",
+    content: `
+      <h2>What Are British Silver Date Letters?</h2>
+      <p><strong>A British silver date letter is a single letter, stamped by an assay office, that shows the year a piece of silver was hallmarked.</strong> Each assay office runs the alphabet in cycles of about 20 letters, changing the font, case and shield shape every cycle so that the same letter never repeats in the same style.</p>
+      <p>Date letters are the most precise dating tool in antique silver. Together with the town mark and the standard mark, they let you date a spoon, teapot or candlestick to a single year. This guide shows how to read them, with cycle tables and examples. For the wider picture of marks, start with our guide to <a href="https://antiqueidentifier.site/blog/antique-silver-hallmarks-explained">antique silver hallmarks explained</a>.</p>
+
+      <h2>The Five Marks on British Sterling Silver</h2>
+      <p><strong>A full British hallmark has up to five stamps: the maker's mark, the standard mark, the assay office mark, the date letter and, for some periods, the duty mark.</strong> Read them in this order.</p>
+      <table>
+        <thead><tr><th>Mark</th><th>What it shows</th><th>Typical symbol</th></tr></thead>
+        <tbody>
+          <tr><td>Maker's mark</td><td>The silversmith or firm, as initials</td><td>Letters in a small shield</td></tr>
+          <tr><td>Standard mark</td><td>Silver purity</td><td>Lion passant (sterling, 92.5%); Britannia (95.8%)</td></tr>
+          <tr><td>Assay office mark</td><td>Where it was tested</td><td>Leopard's head (London), anchor (Birmingham), crown (Sheffield), castle (Edinburgh)</td></tr>
+          <tr><td>Date letter</td><td>Year of assay</td><td>A letter in a shaped shield</td></tr>
+          <tr><td>Duty mark</td><td>Tax paid, 1784 to 1890</td><td>Profile head of the sovereign</td></tr>
+        </tbody>
+      </table>
+      <p>The lion passant has marked sterling in England since 1544. The Britannia standard was compulsory from 1697 to 1719, when a figure of Britannia and a lion's head erased replaced the usual marks, and it has been optional since 1720.</p>
+
+      <h2>How to Read a Date Letter, Step by Step</h2>
+      <p><strong>To read a date letter, first identify the assay office, then match the letter's style and shield shape to that office's cycle chart.</strong> The letter alone is not enough, because every office reuses the alphabet.</p>
+      <ol>
+        <li><strong>Find the town mark.</strong> A leopard's head means London, an anchor Birmingham, a crown Sheffield.</li>
+        <li><strong>Find the lion passant</strong> to confirm sterling, or a Britannia for higher-grade silver.</li>
+        <li><strong>Note the letter style:</strong> capital or lowercase, Roman or Gothic, and the shape of the shield around it.</li>
+        <li><strong>Check for a sovereign's head.</strong> Its presence means the piece was marked between 1784 and 1890, which narrows the cycle.</li>
+        <li><strong>Match against a chart</strong> for that office and cycle. Use a loupe, as worn marks are often unreadable by eye.</li>
+      </ol>
+      <blockquote>Tip: photograph the whole hallmark group in raking light. A single reading of a worn letter is unreliable, so confirm it against the other marks.</blockquote>
+
+      <h2>London Date Letter Cycles</h2>
+      <p><strong>London date letters run in 20-letter cycles that begin on a fixed year, and each cycle alternates between capital and lowercase styles.</strong> The letter A marks the start of each cycle, and the letter changed each year, historically around 29 May.</p>
+      <table>
+        <thead><tr><th>Cycle starts (letter A)</th><th>Period covered</th></tr></thead>
+        <tbody>
+          <tr><td>1716</td><td>1716 to 1735 (Georgian, early)</td></tr>
+          <tr><td>1756</td><td>1756 to 1775 (Georgian)</td></tr>
+          <tr><td>1796</td><td>1796 to 1815 (Regency era)</td></tr>
+          <tr><td>1836</td><td>1836 to 1855 (early Victorian)</td></tr>
+          <tr><td>1876</td><td>1876 to 1895 (late Victorian)</td></tr>
+          <tr><td>1916</td><td>1916 to 1935 (Edwardian to Art Deco)</td></tr>
+          <tr><td>1956</td><td>1956 to 1974 (post-war)</td></tr>
+        </tbody>
+      </table>
+      <p>Other cycles begin in 1736, 1776, 1816, 1856, 1896 and 1936, using the opposite case. From 1975 the date letter changes on 1 January, so it matches the calendar year, and a special millennium mark was used in 2000.</p>
+
+      <h2>Other British Assay Offices</h2>
+      <p><strong>Birmingham and Sheffield began hallmarking in 1773, and each uses its own date letter sequence, so you cannot read a Birmingham letter on a London chart.</strong> Regional offices reflect where silver was made.</p>
+      <ul>
+        <li><strong>London:</strong> leopard's head, crowned until 1822, uncrowned afterwards. The most common mark on fine Georgian silver.</li>
+        <li><strong>Birmingham:</strong> an anchor. Home to large producers of boxes, vesta cases and flatware.</li>
+        <li><strong>Sheffield:</strong> a crown, replaced by a rose from 1975. Famous for Sheffield plate and cutlery.</li>
+        <li><strong>Edinburgh:</strong> a three-towered castle, with a thistle for sterling from 1759.</li>
+        <li><strong>Dublin:</strong> a crowned harp, often with a Hibernia figure from 1731 as a duty mark.</li>
+        <li><strong>Provincial offices</strong> such as Chester, Exeter, Newcastle and York closed at various times and their silver is often rarer and more valuable.</li>
+      </ul>
+
+      <h2>Common Dating Mistakes</h2>
+      <p><strong>The most common mistake is reading a date letter without confirming the assay office, which can misdate a piece by decades.</strong> Watch for these traps.</p>
+      <ul>
+        <li><strong>Wrong cycle:</strong> a lowercase letter in a rounded shield belongs to a different cycle than the same letter in a square one.</li>
+        <li><strong>Worn or rubbed marks:</strong> flatware and the bases of teapots lose detail quickly.</li>
+        <li><strong>Later additions:</strong> lids, handles or spouts replaced in a later year carry their own marks, so a matching set may not be original. A single piece with two different date letters is often married or repaired.</li>
+        <li><strong>Import and foreign marks:</strong> a mark that resembles a hallmark but sits in a stamp with no town mark may be foreign or a later reproduction. See <a href="https://antiqueidentifier.site/blog/how-to-identify-real-vs-fake-antiques">how to identify real vs fake antiques</a>.</li>
+        <li><strong>Fake hallmarks:</strong> cast or transposed marks may appear on forgeries. A blurred, cast-looking mark with soft edges is a warning sign.</li>
+      </ul>
+
+      <h2>What a Date Letter Means for Value</h2>
+      <p><strong>A readable date letter, a known maker and an early date generally raise the value of antique silver, but weight, condition and desirability still decide the price.</strong> Georgian London silver by notable makers such as Hester Bateman or Paul Storr carries a premium, while mass-produced Victorian and later pieces are often valued closer to scrap weight.</p>
+      <ul>
+        <li>Complete, original sets and matched pairs sell better than odd pieces.</li>
+        <li>Heavy-gauge, plain pieces by named makers sell better than thin, over-polished ones.</li>
+        <li>Engraved crests and initials can reduce or add value depending on the family.</li>
+      </ul>
+      <p>To go further, read our guide on <a href="https://antiqueidentifier.site/blog/how-much-is-my-antique-worth-complete-valuation-guide-2026">how to value an antique</a>, and see our jewelry equivalent in the <a href="https://antiqueidentifier.site/blog/antique-jewelry-hallmarks-gold-marks-guide">antique jewelry hallmarks guide</a>. For decoding other maker's marks, see the <a href="https://antiqueidentifier.site/blog/antique-marks-and-symbols-decoding-guide">marks and symbols decoding guide</a>.</p>
+
+      <h2>Quick Checklist for Dating British Silver</h2>
+      <ul>
+        <li>Clean the piece gently and use a 10x loupe and bright side lighting.</li>
+        <li>Identify the town mark and the standard mark first.</li>
+        <li>Record the date letter's case, font and shield shape.</li>
+        <li>Check for a sovereign's head (1784 to 1890).</li>
+        <li>Confirm with a published chart for the specific office and cycle.</li>
+        <li>Check whether all parts of the piece carry matching marks.</li>
+        <li>Photograph every mark before you try to sell, insure or consign.</li>
+      </ul>
+
+      <h2>Frequently Asked Questions</h2>
+      <h3>How do I find the year from a silver date letter?</h3>
+      <p>Identify the assay office from the town mark, then compare the letter's font, case and shield shape with that office's date letter chart. The letter alone is not enough because each office repeats its alphabet every cycle.</p>
+      <h3>What does the lion passant mean on silver?</h3>
+      <p>A lion walking to the left with a raised paw means the item is sterling silver, at least 92.5% pure. It has been used on English silver since 1544.</p>
+      <h3>Why does my silver have no date letter?</h3>
+      <p>Silver made before about 1478 has no date letters, and some small items were exempt. Foreign silver, silver plate and pieces with worn marks may also show none. Absence of a letter is not proof of a fake, but investigate further.</p>
+      <h3>What does the sovereign's head mark mean?</h3>
+      <p>It is a duty mark showing tax was paid. It was used between 1784 and 1890, so any piece carrying it was hallmarked in that window.</p>
+      <h3>Is hallmarked silver always valuable?</h3>
+      <p>No. Hallmarks prove purity and date, not value. Maker, weight, form, condition and demand determine the price, and many Victorian pieces sell near the value of their silver content.</p>
+
+      <h2>Identify Your Silver With Relico</h2>
+      <p>If you have a hallmarked piece and are unsure what it is, Relico can help you start. Photograph the whole piece and a sharp close-up of the hallmarks, and the app suggests likely type, period and origin so you know what to research next.</p>
+
+      <h3>Ready to Identify Your Antiques?</h3>
+      <p>Download Relico now and start discovering the hidden value in your treasures.</p>
+      <p><a href="https://apps.apple.com/app/apple-store/id6755323659?pt=127969199&ct=relico-landing&mt=8">Download on the App Store</a> | <a href="https://play.google.com/store/apps/details?id=com.circularx.antiqueidapp&pcampaignid=web_share">Get it on Google Play</a></p>
+    `
   }
 ];
 

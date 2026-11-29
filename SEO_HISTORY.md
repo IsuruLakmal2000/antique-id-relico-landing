@@ -43,3 +43,7 @@ Cadence: 1 article / 2 days. Check this file first to avoid cannibalization and 
 ## 2026-11-25
 | 2026-11-25 | how-to-identify-antique-rugs-guide | how to identify antique rugs | Textiles | ~1,400 words, table, FAQ x5, links to real-vs-fake, photo, valuation. New category (textiles). Image reused from clocks post (no network to verify a rug image; replace with unique rug art). Added to collectibles cluster. |
 - Backlog next: pottery vs porcelain, British silver date letters, lithographs/prints, cameras, coins, Sri Lanka/South Asia antiques. No analytics access still.
+
+## 2026-11-29
+| 2026-11-29 | british-silver-date-letters-how-to-date-hallmarked-silver | british silver date letters | Silver | ~1,330 words, 2 tables, FAQ x5, checklist; links to silver hallmarks, real-vs-fake, valuation, jewelry hallmarks, marks decoding. Added to marks cluster (cross-links to/from silver hallmarks via cluster related blocks). Image reused from silver post (no network). |
+- Backlog next: pottery vs porcelain, lithographs/prints, cameras, coins, Sri Lanka/South Asia antiques. Still no analytics access; unique imagery per post still outstanding.
