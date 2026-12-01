@@ -2729,6 +2729,98 @@ const baseBlogPosts: BlogPost[] = [
       <p>Download Relico now and start discovering the hidden value in your treasures.</p>
       <p><a href="https://apps.apple.com/app/apple-store/id6755323659?pt=127969199&ct=relico-landing&mt=8">Download on the App Store</a> | <a href="https://play.google.com/store/apps/details?id=com.circularx.antiqueidapp&pcampaignid=web_share">Get it on Google Play</a></p>
     `
+  },
+  {
+    id: "19",
+    title: "Pottery vs Porcelain: How to Tell the Difference (Antique Ceramics Guide)",
+    slug: "pottery-vs-porcelain-how-to-tell-the-difference",
+    excerpt: "Learn how to tell pottery from porcelain with the light test, tap test and foot-rim check. Includes firing temperatures, era dates, regional styles, value and FAQ.",
+    author: "Relico Editorial Team",
+    date: "December 1, 2026",
+    readTime: "7 min read",
+    category: "Porcelain",
+    imageUrl: "https://images.unsplash.com/photo-1578301978162-7aae4d755744?q=80&w=2044&auto=format&fit=crop",
+    content: `
+      <h2>What Is the Difference Between Pottery and Porcelain?</h2>
+      <p><strong>Pottery is fired clay that stays porous and opaque, while porcelain is fired at a much higher temperature until it becomes vitrified, dense, non-porous and often translucent.</strong> Pottery (earthenware and stoneware) is fired between roughly 1,000°C and 1,300°C. True hard-paste porcelain needs about 1,300°C to 1,400°C and a mix of kaolin and petuntse (china stone).</p>
+      <p>Telling the two apart is the first step in valuing a ceramic piece, because the category shapes the price, the likely maker and the marks you should expect. This guide gives you practical tests you can do at home. Once you know the body type, move on to our guide to <a href="https://antiqueidentifier.site/blog/antique-porcelain-marks-identification-guide">antique porcelain marks</a>.</p>
+
+      <h2>The Four Main Ceramic Bodies</h2>
+      <p><strong>A ceramic body is the clay mixture a piece is made from, and it decides how the object looks, sounds and feels.</strong> Collectors usually sort pieces into four groups.</p>
+      <table>
+        <thead><tr><th>Body</th><th>Firing temperature</th><th>Appearance</th><th>Typical examples</th></tr></thead>
+        <tbody>
+          <tr><td>Earthenware</td><td>1,000–1,150°C</td><td>Porous, opaque, soft glaze that chips</td><td>Delftware, creamware, majolica, slipware</td></tr>
+          <tr><td>Stoneware</td><td>1,200–1,300°C</td><td>Dense, opaque, grey or brown, rings when tapped</td><td>Salt-glazed jugs, Doulton, Japanese Bizen</td></tr>
+          <tr><td>Soft-paste porcelain</td><td>1,100–1,250°C</td><td>Translucent, glassy glaze, creamy tone</td><td>Early Sèvres, Chelsea, Derby, Worcester</td></tr>
+          <tr><td>Hard-paste and bone china</td><td>1,250–1,400°C</td><td>White, bright, translucent, rings clearly</td><td>Meissen, Chinese export, Spode, Minton</td></tr>
+        </tbody>
+      </table>
+
+      <h2>Home Tests to Tell Pottery From Porcelain</h2>
+      <p><strong>The most reliable home tests are the light test, the tap test, the foot-rim check and the weight comparison.</strong> Use several together, because one test can mislead.</p>
+      <h3>Hold It to the Light</h3>
+      <p>The translucency test means holding a thin part, such as a rim or cup wall, against a bright light. Porcelain and bone china glow, and you can often see your fingers as shadows. Pottery stays opaque. Thick porcelain figures may show little light, so test the thinnest area.</p>
+      <h3>Tap It Gently</h3>
+      <p>The tap test uses a fingernail or pencil on the rim. Porcelain gives a clear, high, ringing note that lasts. Earthenware gives a dull thud. Stoneware sits between them with a short, dense ring. Do not tap a cracked piece, since the note will be dead whatever the body.</p>
+      <h3>Inspect the Foot Rim</h3>
+      <p>The unglazed foot rim shows the raw body. Earthenware looks buff, red or cream and feels gritty or chalky. Stoneware is grey or brown and dense. Porcelain is pure white and fine-grained, almost like sugar or sea salt. Hard-paste often shows a few tiny black specks or "kiln grit".</p>
+      <h3>Check the Glaze and Chips</h3>
+      <p>Earthenware glaze sits on the surface and often shows crazing, a web of fine cracks, and chips reveal a soft coloured body beneath. Porcelain glaze fuses with the body, and a chip shows white, glassy material. Brown tea stains in hairlines suggest a porous body.</p>
+      <h3>Compare the Weight</h3>
+      <p>Porcelain feels lighter and finer for its size than earthenware. A thick-walled stoneware mug is noticeably heavier. Weight is a clue only, because heavy Victorian ironstone china can fool you.</p>
+
+      <h2>Era Date Ranges for Major Ceramic Types</h2>
+      <p><strong>Era attribution depends on the material and the maker, because each ceramic type became popular in a specific window.</strong></p>
+      <ul>
+        <li><strong>Chinese hard-paste porcelain:</strong> developed in the Tang and Song dynasties, exported to Europe in volume from the 1600s.</li>
+        <li><strong>Delftware (tin-glazed earthenware):</strong> Netherlands and England, about 1600–1800.</li>
+        <li><strong>Meissen, Germany:</strong> first European hard-paste porcelain, from 1710.</li>
+        <li><strong>English soft-paste and bone china:</strong> soft-paste from the 1740s, bone china perfected by Josiah Spode around 1800.</li>
+        <li><strong>Creamware and pearlware:</strong> Staffordshire, about 1760–1830.</li>
+        <li><strong>Transfer-printed ironstone:</strong> Staffordshire, about 1813–1900.</li>
+        <li><strong>Art pottery:</strong> Rookwood, Moorcroft and Martin Brothers, about 1880–1930.</li>
+      </ul>
+
+      <h2>Regional Styles to Recognise</h2>
+      <p><strong>Regional style means the shapes, glazes and decoration that point to a country or pottery district.</strong> England's Staffordshire Potteries produced most of the affordable earthenware, with blue-and-white transfer-ware sold worldwide. Germany and France led fine porcelain, with Meissen and Sèvres as benchmarks. China and Japan produced both porcelain and stoneware, from blue-and-white Jingdezhen export wares to Japanese Satsuma earthenware with fine crackled glaze. In South Asia, collectors often find Chinese export porcelain and English transfer-ware that arrived through colonial trade, so a piece found locally may still be European or Chinese in origin.</p>
+
+      <h2>Pottery vs Porcelain: Does It Affect Value?</h2>
+      <p><strong>Porcelain is not automatically worth more than pottery, because maker, rarity, condition and decoration matter more than body type.</strong> A signed Moorcroft stoneware vase or a rare piece of slipware can outsell common porcelain tea sets. Even so, early porcelain from Meissen, Worcester, or Chinese kilns often reaches higher prices than ordinary earthenware. Condition is critical: cracks, restoration and rubbed gilding reduce value sharply. For a wider pricing method, read our <a href="https://antiqueidentifier.site/blog/how-to-determine-price-of-antique">guide to determining the price of an antique</a>.</p>
+
+      <h2>Identification Checklist</h2>
+      <ul>
+        <li>Hold the thinnest part to bright light and note any translucency.</li>
+        <li>Tap the rim and listen for a ring or a thud.</li>
+        <li>Examine the unglazed foot rim for colour and texture.</li>
+        <li>Look for crazing, chips and glaze that pools or sits on top.</li>
+        <li>Turn the piece over and photograph every mark, number and impressed stamp.</li>
+        <li>Note the shape, decoration and likely country of origin.</li>
+        <li>Check for repairs under UV light or by running a fingernail along seams.</li>
+      </ul>
+
+      <h2>Common Mistakes</h2>
+      <p><strong>The most common mistake is assuming that anything white and glazed is porcelain.</strong> Many white earthenware plates are glossy. Another error is trusting marks alone, since forged Meissen and Chinese reign marks are widespread. Always match the mark to the body, form and decoration. Our guide to <a href="https://antiqueidentifier.site/blog/how-to-identify-real-vs-fake-antiques">real versus fake antiques</a> explains how to cross-check evidence.</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <h3>Is china the same as porcelain?</h3>
+      <p>Yes, in general use "china" means porcelain, named after China where it originated. Bone china is a specific English porcelain containing bone ash.</p>
+      <h3>How can I tell porcelain from pottery without breaking it?</h3>
+      <p>Use the light test on a thin edge, the tap test for a clear ring, and inspect the unglazed foot rim for fine white body rather than coloured, gritty clay.</p>
+      <h3>Is stoneware pottery or porcelain?</h3>
+      <p>Stoneware counts as pottery. It is dense and strong, but it is opaque and usually grey or brown, unlike translucent white porcelain.</p>
+      <h3>Is old pottery worth money?</h3>
+      <p>Sometimes. Pieces by known makers, early slipware, Delftware and art pottery can be valuable. Plain, damaged, mass-produced items are usually worth little.</p>
+      <h3>Does crazing mean my piece is fake?</h3>
+      <p>No. Crazing is common in earthenware as the glaze ages. It lowers value slightly but does not signal a fake.</p>
+
+      <h2>Identify Your Ceramics With Relico</h2>
+      <p>Not sure whether your plate, vase or teapot is pottery or porcelain? Relico helps you start. Photograph the whole piece, then take close-ups of the base and any marks. The app suggests likely type, period and origin, so you know what to research next. For tips on good photos, see <a href="https://antiqueidentifier.site/blog/how-to-identify-antiques-by-photo">how to identify antiques by photo</a>.</p>
+
+      <h3>Ready to Identify Your Antiques?</h3>
+      <p>Download Relico now and start discovering the hidden value in your treasures.</p>
+      <p><a href="https://apps.apple.com/app/apple-store/id6755323659?pt=127969199&ct=relico-landing&mt=8">Download on the App Store</a> | <a href="https://play.google.com/store/apps/details?id=com.circularx.antiqueidapp&pcampaignid=web_share">Get it on Google Play</a></p>
+    `
   }
 ];
 

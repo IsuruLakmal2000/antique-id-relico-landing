@@ -47,3 +47,7 @@ Cadence: 1 article / 2 days. Check this file first to avoid cannibalization and 
 ## 2026-11-29
 | 2026-11-29 | british-silver-date-letters-how-to-date-hallmarked-silver | british silver date letters | Silver | ~1,330 words, 2 tables, FAQ x5, checklist; links to silver hallmarks, real-vs-fake, valuation, jewelry hallmarks, marks decoding. Added to marks cluster (cross-links to/from silver hallmarks via cluster related blocks). Image reused from silver post (no network). |
 - Backlog next: pottery vs porcelain, lithographs/prints, cameras, coins, Sri Lanka/South Asia antiques. Still no analytics access; unique imagery per post still outstanding.
+
+## 2026-12-01
+| 2026-12-01 | pottery-vs-porcelain-how-to-tell-the-difference | pottery vs porcelain | Porcelain/Ceramics | ~1,150 words, table, checklist, FAQ x5, links to porcelain marks, price, real-vs-fake, photo. Added to marks cluster. Image reused (no network). |
+- Backlog next: lithographs/prints, cameras, coins, Sri Lanka/South Asia antiques. Still no analytics access.
