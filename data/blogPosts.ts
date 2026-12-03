@@ -2821,6 +2821,117 @@ const baseBlogPosts: BlogPost[] = [
       <p>Download Relico now and start discovering the hidden value in your treasures.</p>
       <p><a href="https://apps.apple.com/app/apple-store/id6755323659?pt=127969199&ct=relico-landing&mt=8">Download on the App Store</a> | <a href="https://play.google.com/store/apps/details?id=com.circularx.antiqueidapp&pcampaignid=web_share">Get it on Google Play</a></p>
     `
+  },
+  {
+    id: "20",
+    title: "Antique Prints Identification: Engraving vs Etching vs Lithograph",
+    slug: "antique-prints-identification-engraving-etching-lithograph",
+    excerpt: "Learn how to identify antique prints: tell engravings, etchings and lithographs from modern reproductions using the plate mark, loupe dot test, paper and signatures.",
+    author: "Relico Editorial Team",
+    date: "December 3, 2026",
+    readTime: "8 min read",
+    category: "Prints",
+    imageUrl: "https://images.unsplash.com/photo-1578301978162-7aae4d755744?q=80&w=2044&auto=format&fit=crop",
+    content: `
+      <h2>How Do You Identify an Antique Print?</h2>
+      <p><strong>Antique prints are identified by examining how the image was made: engraved and etched lines are pressed into the paper, lithographs show a greasy crayon grain, and photomechanical reproductions show a regular dot pattern under magnification.</strong> The printing method is the single biggest factor in a print's authenticity, age and value, so always settle it first.</p>
+      <p>Many framed "antique prints" on the market are 20th-century offset reproductions of older images. This guide shows how to separate original engravings, etchings, woodcuts and lithographs from modern copies, using a 10x loupe and a few simple checks. If you are still unsure whether an item is old at all, start with our guide on <a href="https://antiqueidentifier.site/blog/how-do-you-know-if-something-is-antique">how to know if something is antique</a>.</p>
+
+      <h2>The Main Antique Printing Methods</h2>
+      <p><strong>A printing method is the technique used to transfer an image from a prepared surface to paper, and each leaves a distinct physical signature.</strong> The table below summarises the processes you will meet most often.</p>
+      <table>
+        <thead><tr><th>Method</th><th>Type</th><th>Typical dates</th><th>Key identifying sign</th></tr></thead>
+        <tbody>
+          <tr><td>Woodcut</td><td>Relief</td><td>1400s onward</td><td>Bold lines, slightly uneven ink, wood grain texture in solid areas</td></tr>
+          <tr><td>Copper engraving</td><td>Intaglio</td><td>1500s–1800s</td><td>Crisp, swelling lines; raised ink; plate mark</td></tr>
+          <tr><td>Etching</td><td>Intaglio</td><td>1500s onward</td><td>Freer, wobblier lines than engraving; plate mark</td></tr>
+          <tr><td>Mezzotint</td><td>Intaglio</td><td>1650s–1850s</td><td>Velvety, deep blacks made from tiny burr dots</td></tr>
+          <tr><td>Aquatint</td><td>Intaglio</td><td>1770s–1900s</td><td>Soft tonal washes like watercolour, often hand-coloured</td></tr>
+          <tr><td>Steel engraving</td><td>Intaglio</td><td>1820s–1880s</td><td>Very fine, even lines; common in Victorian book plates</td></tr>
+          <tr><td>Lithograph</td><td>Planographic</td><td>1798 onward</td><td>Crayon grain, no plate mark, flat ink surface</td></tr>
+          <tr><td>Chromolithograph</td><td>Planographic</td><td>1840s–1920s</td><td>Rich layered colour from many stones</td></tr>
+          <tr><td>Offset reproduction</td><td>Photomechanical</td><td>1900s onward</td><td>Uniform dot or rosette pattern under a loupe</td></tr>
+        </tbody>
+      </table>
+
+      <h2>Engraving vs Etching vs Lithograph</h2>
+      <p><strong>Engravings are cut into metal with a burin, etchings are bitten into metal with acid, and lithographs are drawn on stone with a greasy crayon and printed from a flat surface.</strong> These are the three terms buyers confuse most.</p>
+      <h3>Engravings</h3>
+      <p>Engraved lines start sharp, swell, and taper cleanly. Shading is built from precise parallel hatching and cross-hatching. Run a fingertip lightly over a dark area: the ink often stands slightly proud of the paper.</p>
+      <h3>Etchings</h3>
+      <p>Etched lines have a rounded, looser feel because the artist drew through a wax ground with a needle. Line ends are blunt, and the lines tend to be of consistent width. Rembrandt and Whistler are the best-known etchers.</p>
+      <h3>Lithographs</h3>
+      <p>A lithograph has no incised line at all. Under a loupe you will see a soft, granular texture where crayon met the grained stone, and the ink sits flat. There is no plate mark. Lithography was invented in Bavaria by Alois Senefelder in 1798 and spread quickly through France, Britain and the United States.</p>
+
+      <h2>The Plate Mark Test</h2>
+      <p><strong>A plate mark is the rectangular indentation left when an engraved or etched metal plate is pressed into damp paper under high pressure.</strong> Look at the paper just outside the image, ideally in raking light from a lamp held low. A true intaglio print will show a bevelled, embossed rectangle. Lithographs and offset prints will not.</p>
+      <p>Be careful: a plate mark can be trimmed off or faked by embossing a modern print, so treat it as one clue and not as proof. Check it alongside the other tests below.</p>
+
+      <h2>The 10x Loupe Dot Test</h2>
+      <p><strong>The dot test checks for the regular halftone screen that proves a print is a modern mechanical reproduction.</strong> Examine a solid-looking colour area under a 10x loupe. Genuine old prints show continuous lines, grain or irregular stipple. A reproduction shows evenly spaced dots, often in a rosette arrangement of cyan, magenta, yellow and black.</p>
+      <p>The halftone screen became commercially common from the 1890s, so any print with a perfect dot pattern is no earlier than that, and usually much later.</p>
+
+      <h2>Paper, Watermarks and Foxing</h2>
+      <p><strong>Antique print paper is identified by its fibre, thickness and watermarks, which show how and when it was made.</strong> Before about 1840, paper was made from linen and cotton rags. It is soft, slightly textured and often shows faint chain lines when held to the light. After roughly 1850, wood-pulp paper became widespread, and it yellows and turns brittle faster.</p>
+      <ul>
+        <li><strong>Laid paper:</strong> shows parallel chain lines against light; typical of hand-made paper before 1800.</li>
+        <li><strong>Wove paper:</strong> smooth, even texture; common from the late 1700s onward.</li>
+        <li><strong>Watermarks:</strong> a Pro Patria, Britannia or maker's mark can help date the sheet to a decade.</li>
+        <li><strong>Foxing:</strong> brown, rust-coloured spots caused by mould and iron traces. Genuine foxing is irregular; artificial staining is often even.</li>
+        <li><strong>Toning:</strong> a uniform tan across the whole sheet suggests acidic backing board.</li>
+      </ul>
+
+      <h2>Signatures, Numbers and Inscriptions</h2>
+      <p><strong>An edition mark is the pencil notation, usually below the image, that records a print's number in a limited run, such as 12/50.</strong> Signed and numbered editions became standard practice in the late 19th century, popularised by artists in the etching revival. Earlier prints often carry only a printed inscription in the margin, such as the artist's name followed by "del." (drew), "sculp." (engraved) or "imp." (printed).</p>
+      <p>Be wary of signatures that look printed rather than written. Under a loupe, a genuine pencil signature shows graphite glitter and pressure variation. A printed "signature" shows the same dot or line pattern as the rest of the image.</p>
+
+      <h2>Regional Print Traditions</h2>
+      <p><strong>Different countries developed distinct print styles that help with attribution.</strong></p>
+      <ul>
+        <li><strong>Germany and the Netherlands:</strong> woodcuts and engravings by Dürer and the Dutch masters set early standards.</li>
+        <li><strong>Britain:</strong> mezzotints, aquatints and hand-coloured sporting and topographical prints flourished from the 1700s to 1840s.</li>
+        <li><strong>France:</strong> lithography and the poster art of the 1890s Belle Époque, including Toulouse-Lautrec.</li>
+        <li><strong>Japan:</strong> ukiyo-e woodblock prints by Hokusai and Hiroshige, with careful attention to edition, seals and colour.</li>
+        <li><strong>United States:</strong> Currier and Ives lithographs, 1835 to 1907, are the best-known American popular prints.</li>
+      </ul>
+
+      <h2>Antique Print Identification Checklist</h2>
+      <ul>
+        <li>Examine the image under a 10x loupe for lines, grain or dots.</li>
+        <li>Check for a plate mark in raking light.</li>
+        <li>Hold the sheet to the light for chain lines and watermarks.</li>
+        <li>Look for foxing, toning and signs of age that vary naturally across the sheet.</li>
+        <li>Read the margin for the artist, engraver, publisher and date.</li>
+        <li>Remove the frame backing, if safe, to see the sheet's reverse and any old labels.</li>
+        <li>Compare the image to published catalogues or museum collections online.</li>
+      </ul>
+
+      <h2>What Are Antique Prints Worth?</h2>
+      <p><strong>Antique print value depends on the artist, the subject, the printing method, the edition rarity and especially the condition.</strong> Decorative botanical, map and bird prints from the 1700s and 1800s often sell for between $30 and $500. Fine impressions by major artists such as Dürer, Rembrandt, Audubon or Hiroshige can reach thousands or more. Mass-produced reproductions typically fetch only a few dollars.</p>
+      <p>Condition issues that reduce value include trimmed margins, tears, water staining, glue marks and heavy foxing. For a broader framework, see our <a href="https://antiqueidentifier.site/blog/how-to-determine-price-of-antique">antique valuation guide</a> and learn how to avoid costly mistakes in <a href="https://antiqueidentifier.site/blog/how-to-identify-real-vs-fake-antiques">real vs fake antiques</a>.</p>
+
+      <h2>Common Mistakes</h2>
+      <p><strong>The most common mistake is trusting a frame, a gilded label or a signature instead of testing the print itself.</strong> Another is cleaning or bleaching a print, which can destroy its value. Never use tape or ordinary glue, and avoid direct sunlight. Keep prints in acid-free mounts and away from damp.</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <h3>How can I tell if a print is an original or a reproduction?</h3>
+      <p>Use a 10x loupe. Originals show lines, crayon grain or irregular stipple, while reproductions show a regular halftone dot pattern. A plate mark also suggests an original intaglio print.</p>
+      <h3>What is the difference between a lithograph and an engraving?</h3>
+      <p>An engraving is cut into metal and prints from incised lines, leaving a plate mark. A lithograph is drawn on stone with a greasy crayon and prints from a flat surface with a granular texture and no plate mark.</p>
+      <h3>Are old prints valuable?</h3>
+      <p>Some are. Prints by well-known artists, early botanical and natural history plates, and rare Japanese woodblocks can be valuable. Most decorative 19th-century prints sell for modest sums.</p>
+      <h3>Does foxing mean a print is old?</h3>
+      <p>Foxing suggests age and humidity, but it can be faked and does not prove authenticity by itself. Check it alongside paper and printing method.</p>
+      <h3>When did signed limited editions begin?</h3>
+      <p>Signing and numbering prints in pencil became common practice from the late 19th century. Earlier prints usually carry printed credits instead of a pencil signature.</p>
+
+      <h2>Identify Your Antique Prints With Relico</h2>
+      <p>Found a framed print in an attic or at an estate sale? Relico gives you a fast starting point. Photograph the whole print, then take close-ups of the margins, signature and any labels. The app suggests likely type, period and similar items so you know what to research next. For high-value pieces, follow up with a print specialist or auction house.</p>
+
+      <h3>Ready to Identify Your Antiques?</h3>
+      <p>Download Relico now and start discovering the hidden value in your treasures.</p>
+      <p><a href="https://apps.apple.com/app/apple-store/id6755323659?pt=127969199&ct=relico-landing&mt=8">Download on the App Store</a> | <a href="https://play.google.com/store/apps/details?id=com.circularx.antiqueidapp&pcampaignid=web_share">Get it on Google Play</a></p>
+    `
   }
 ];
 

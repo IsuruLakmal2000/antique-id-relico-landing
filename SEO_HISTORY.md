@@ -51,3 +51,7 @@ Cadence: 1 article / 2 days. Check this file first to avoid cannibalization and 
 ## 2026-12-01
 | 2026-12-01 | pottery-vs-porcelain-how-to-tell-the-difference | pottery vs porcelain | Porcelain/Ceramics | ~1,150 words, table, checklist, FAQ x5, links to porcelain marks, price, real-vs-fake, photo. Added to marks cluster. Image reused (no network). |
 - Backlog next: lithographs/prints, cameras, coins, Sri Lanka/South Asia antiques. Still no analytics access.
+
+## 2026-12-03
+| 2026-12-03 | antique-prints-identification-engraving-etching-lithograph | antique prints identification | Prints | ~1,250 words, table, checklist, FAQ x5, links to is-something-antique, valuation, real-vs-fake. Added to collectibles cluster. Image reused (no network). |
+- Backlog next: cameras, coins, Sri Lanka/South Asia antiques. Still no analytics access.
