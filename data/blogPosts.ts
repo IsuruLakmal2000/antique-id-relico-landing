@@ -2831,7 +2831,7 @@ const baseBlogPosts: BlogPost[] = [
     date: "December 3, 2026",
     readTime: "8 min read",
     category: "Prints",
-    imageUrl: "https://images.unsplash.com/photo-1578301978162-7aae4d755744?q=80&w=2044&auto=format&fit=crop",
+    imageUrl: "https://antiqueidentifier.site/blog/antique-prints-identification.jpg",
     content: `
       <h2>How Do You Identify an Antique Print?</h2>
       <p><strong>Antique prints are identified by examining how the image was made: engraved and etched lines are pressed into the paper, lithographs show a greasy crayon grain, and photomechanical reproductions show a regular dot pattern under magnification.</strong> The printing method is the single biggest factor in a print's authenticity, age and value, so always settle it first.</p>
