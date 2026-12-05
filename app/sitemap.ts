@@ -4,6 +4,10 @@ import { blogPosts } from '@/data/blogPosts';
 export default function sitemap(): MetadataRoute.Sitemap {
     const baseUrl = 'https://antiqueidentifier.site';
 
+    const latestBlogDate = blogPosts[0]
+        ? new Date(blogPosts[0].updated ?? blogPosts[0].date)
+        : new Date('2026-11-17');
+
     // Static pages
     const routes = [
         {
@@ -38,7 +42,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         },
         {
             url: `${baseUrl}/blog`,
-            lastModified: new Date('2026-11-17'),
+            lastModified: Number.isNaN(latestBlogDate.getTime()) ? new Date('2026-11-17') : latestBlogDate,
             changeFrequency: 'weekly' as const,
             priority: 0.8,
         },

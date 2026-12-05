@@ -2447,7 +2447,7 @@ const baseBlogPosts: BlogPost[] = [
       </ul>
 
       <h2>Step 4: Judge the Case Style and Material</h2>
-      <p><strong>Case style places a clock in an era, and the wood, metal, and joinery show whether the case and movement belong together.</strong> Oak was favoured in England before 1700, walnut with marquetry in the late 17th century, and mahogany from about 1750. French cases of the 19th century often use gilt bronze, black slate, or marble. American cases follow the Federal, Empire, Victorian, and Arts and Crafts styles in turn. If you are unsure whether a wooden case is truly period, the checks in our guide to <a href="https://antiqueidentifier.site/blog/how-to-tell-if-furniture-is-antique">telling if furniture is antique</a> apply: look for hand-cut dovetails, saw marks, and consistent wear.</p>
+      <p><strong>Case style places a clock in an era, and the wood, metal, and joinery show whether the case and movement belong together.</strong> Oak was favoured in England before 1700, walnut with marquetry in the late 17th century, and mahogany from about 1750. French cases of the 19th century often use gilt bronze, black slate, or marble. American cases follow the Federal, Empire, Victorian, and Arts and Crafts styles in turn. If you are unsure whether a wooden case is truly period, the checks in our guide to <a href="https://antiqueidentifier.site/blog/how-to-identify-antique-furniture-styles">antique furniture styles and age clues</a> apply: look for hand-cut dovetails, saw marks, and consistent wear.</p>
 
       <h2>Quick Dating Checklist for Antique Clocks</h2>
       <ul>
@@ -2786,7 +2786,7 @@ const baseBlogPosts: BlogPost[] = [
       <p><strong>Regional style means the shapes, glazes and decoration that point to a country or pottery district.</strong> England's Staffordshire Potteries produced most of the affordable earthenware, with blue-and-white transfer-ware sold worldwide. Germany and France led fine porcelain, with Meissen and Sèvres as benchmarks. China and Japan produced both porcelain and stoneware, from blue-and-white Jingdezhen export wares to Japanese Satsuma earthenware with fine crackled glaze. In South Asia, collectors often find Chinese export porcelain and English transfer-ware that arrived through colonial trade, so a piece found locally may still be European or Chinese in origin.</p>
 
       <h2>Pottery vs Porcelain: Does It Affect Value?</h2>
-      <p><strong>Porcelain is not automatically worth more than pottery, because maker, rarity, condition and decoration matter more than body type.</strong> A signed Moorcroft stoneware vase or a rare piece of slipware can outsell common porcelain tea sets. Even so, early porcelain from Meissen, Worcester, or Chinese kilns often reaches higher prices than ordinary earthenware. Condition is critical: cracks, restoration and rubbed gilding reduce value sharply. For a wider pricing method, read our <a href="https://antiqueidentifier.site/blog/how-to-determine-price-of-antique">guide to determining the price of an antique</a>.</p>
+      <p><strong>Porcelain is not automatically worth more than pottery, because maker, rarity, condition and decoration matter more than body type.</strong> A signed Moorcroft stoneware vase or a rare piece of slipware can outsell common porcelain tea sets. Even so, early porcelain from Meissen, Worcester, or Chinese kilns often reaches higher prices than ordinary earthenware. Condition is critical: cracks, restoration and rubbed gilding reduce value sharply. For a wider pricing method, read our <a href="https://antiqueidentifier.site/blog/how-much-is-my-antique-worth-complete-valuation-guide-2026">guide to determining the price of an antique</a>.</p>
 
       <h2>Identification Checklist</h2>
       <ul>
@@ -2831,7 +2831,7 @@ const baseBlogPosts: BlogPost[] = [
     date: "December 3, 2026",
     readTime: "8 min read",
     category: "Prints",
-    imageUrl: "https://antiqueidentifier.site/blog/antique-prints-identification.jpg",
+    imageUrl: "/blog/antique-prints-identification.jpg",
     content: `
       <h2>How Do You Identify an Antique Print?</h2>
       <p><strong>Antique prints are identified by examining how the image was made: engraved and etched lines are pressed into the paper, lithographs show a greasy crayon grain, and photomechanical reproductions show a regular dot pattern under magnification.</strong> The printing method is the single biggest factor in a print's authenticity, age and value, so always settle it first.</p>
@@ -2908,7 +2908,7 @@ const baseBlogPosts: BlogPost[] = [
 
       <h2>What Are Antique Prints Worth?</h2>
       <p><strong>Antique print value depends on the artist, the subject, the printing method, the edition rarity and especially the condition.</strong> Decorative botanical, map and bird prints from the 1700s and 1800s often sell for between $30 and $500. Fine impressions by major artists such as Dürer, Rembrandt, Audubon or Hiroshige can reach thousands or more. Mass-produced reproductions typically fetch only a few dollars.</p>
-      <p>Condition issues that reduce value include trimmed margins, tears, water staining, glue marks and heavy foxing. For a broader framework, see our <a href="https://antiqueidentifier.site/blog/how-to-determine-price-of-antique">antique valuation guide</a> and learn how to avoid costly mistakes in <a href="https://antiqueidentifier.site/blog/how-to-identify-real-vs-fake-antiques">real vs fake antiques</a>.</p>
+      <p>Condition issues that reduce value include trimmed margins, tears, water staining, glue marks and heavy foxing. For a broader framework, see our <a href="https://antiqueidentifier.site/blog/how-much-is-my-antique-worth-complete-valuation-guide-2026">antique valuation guide</a> and learn how to avoid costly mistakes in <a href="https://antiqueidentifier.site/blog/how-to-identify-real-vs-fake-antiques">real vs fake antiques</a>.</p>
 
       <h2>Common Mistakes</h2>
       <p><strong>The most common mistake is trusting a frame, a gilded label or a signature instead of testing the print itself.</strong> Another is cleaning or bleaching a print, which can destroy its value. Never use tape or ordinary glue, and avoid direct sunlight. Keep prints in acid-free mounts and away from damp.</p>
@@ -2927,6 +2927,137 @@ const baseBlogPosts: BlogPost[] = [
 
       <h2>Identify Your Antique Prints With Relico</h2>
       <p>Found a framed print in an attic or at an estate sale? Relico gives you a fast starting point. Photograph the whole print, then take close-ups of the margins, signature and any labels. The app suggests likely type, period and similar items so you know what to research next. For high-value pieces, follow up with a print specialist or auction house.</p>
+
+      <h3>Ready to Identify Your Antiques?</h3>
+      <p>Download Relico now and start discovering the hidden value in your treasures.</p>
+      <p><a href="https://apps.apple.com/app/apple-store/id6755323659?pt=127969199&ct=relico-landing&mt=8">Download on the App Store</a> | <a href="https://play.google.com/store/apps/details?id=com.circularx.antiqueidapp&pcampaignid=web_share">Get it on Google Play</a></p>
+    `
+  },
+  {
+    id: "21",
+    title: "How to Identify Antique Coins: Marks, Metals, Grading & Value",
+    slug: "how-to-identify-antique-coins-guide",
+    excerpt: "Learn how to identify antique and old coins step by step: read legends and mint marks, test silver and gold composition, grade condition, spot counterfeits, and estimate value.",
+    author: "Relico Editorial Team",
+    date: "December 5, 2026",
+    readTime: "10 min read",
+    category: "Coins",
+    imageUrl: "/blog/how-to-identify-antique-coins.jpg",
+    content: `
+      <h2>How Do You Identify an Antique Coin?</h2>
+      <p><strong>To identify an antique coin, examine five physical clues in order: the metal color and weight, the manufacturing method (hammered, cast, or milled), the inscriptions and dates, the mint mark, and the edge design.</strong> Together, those five traits tell you the issuing country, era, denomination, and whether the coin is genuine or a modern replica.</p>
+      <p>People frequently uncover jars of old coins in inherited estates, tucked into antique furniture drawers, or at flea markets without knowing whether a coin is worth fifty cents or five thousand dollars. Because coins were struck in standardized weights and alloys, numismatics is one of the most verifiable areas of antique collecting—provided you avoid damaging the surface first. If you are sorting mixed estate finds and want to separate genuinely old pieces from modern curiosities, start with our foundational guide on <a href="https://antiqueidentifier.site/blog/how-do-you-know-if-something-is-antique">how to know if something is antique</a>.</p>
+
+      <blockquote>Golden rule of coin identification: never clean, polish, dip, or scrub an old coin before identifying it. Harsh cleaning strips original patina and mint luster, which can cut a rare coin's collector value by 50% to 90% overnight.</blockquote>
+
+      <h2>Anatomy of a Coin: Terms Every Collector Needs</h2>
+      <p><strong>Numismatists divide a coin into three surfaces—the obverse (front), the reverse (back), and the edge (the outer rim)—each carrying specific identification clues.</strong> Learning the standard vocabulary makes catalog lookups and auction searches far faster.</p>
+      <ul>
+        <li><strong>Obverse:</strong> the "heads" side, typically showing a monarch, national emblem, allegorical figure (such as Liberty), or ruler's portrait.</li>
+        <li><strong>Reverse:</strong> the "tails" side, usually displaying the denomination, coat of arms, wreath, eagle, or commemorative scene.</li>
+        <li><strong>Legend:</strong> the lettering running around the border of the coin, often in Latin on European and British issues (e.g., <em>DEI GRA REX</em>) or local script on Asian and Middle Eastern coinage.</li>
+        <li><strong>Exergue:</strong> the small space below the main design line on the obverse or reverse where dates, mint marks, or engraver initials often sit.</li>
+        <li><strong>Field and Relief:</strong> the flat background is the field; the raised portrait or lettering is the relief. Wear shows first on the highest points of the relief.</li>
+        <li><strong>Edge:</strong> the third side of the coin—plain, reeded (vertical grooves), lettered, or security-edged—which helps date the minting era and detect cast fakes.</li>
+      </ul>
+
+      <h2>Coin Eras by Manufacturing Method</h2>
+      <p><strong>The way a coin was physically made narrows its age to a broad historical era before you even translate a single letter.</strong> Hand-struck and cast coins behave very differently under a 10x loupe than machine-milled coins.</p>
+      <table>
+        <thead><tr><th>Era &amp; Type</th><th>Approximate Dates</th><th>Manufacturing Method</th><th>Key Visual Clues</th></tr></thead>
+        <tbody>
+          <tr><td>Ancient Greek, Roman &amp; Medieval</td><td>c. 600 BCE – 1500 CE</td><td>Hammered between hand-engraved dies</td><td>Irregular round or oval flan, off-center strike, plain uneven edge, flow lines in metal</td></tr>
+          <tr><td>East Asian Cash Coins</td><td>c. 220 BCE – 1912 CE</td><td>Poured in sand or stone molds (cast)</td><td>Square center hole, raised rim, four Chinese characters on obverse, slight sprue marks on edge</td></tr>
+          <tr><td>Early Milled European &amp; Colonial</td><td>1550s – 1830s</td><td>Screw press and early roller dies</td><td>More circular planchet, early diagonal or lettered security edges, uneven rim thickness</td></tr>
+          <tr><td>Industrial Steam-Press Silver &amp; Gold</td><td>1836 – 1964</td><td>Steam-powered collar press</td><td>Perfectly round rim, crisp reeding, uniform diameter and weight, sharp denticles around border</td></tr>
+          <tr><td>Modern Clad &amp; Base Metal</td><td>1965 – Present</td><td>High-speed modern presses</td><td>Copper core visible along reeded edge on US dimes/quarters, crisp flat surfaces, low weight</td></tr>
+        </tbody>
+      </table>
+
+      <h2>How to Read Dates, Legends, and Mint Marks</h2>
+      <p><strong>A mint mark is a small letter or symbol stamped on a coin to identify the specific facility that struck it, and it is often the single detail that separates a common date from a key rarity.</strong> Two coins with identical designs and years can differ in value by thousands of dollars based solely on one tiny mint letter.</p>
+      <h3>United States Mint Marks (1793–Present)</h3>
+      <p>Check the reverse near the rim, under the wreath, or on the obverse below the date or portrait neck:</p>
+      <ul>
+        <li><strong>No mint mark:</strong> usually Philadelphia (except 1942–1945 war nickels, which carry a large "P" above Monticello, and modern Philadelphia issues).</li>
+        <li><strong>D:</strong> Denver (1906–present) or Dahlonega, Georgia (1838–1861 gold coins).</li>
+        <li><strong>S:</strong> San Francisco (1854–present).</li>
+        <li><strong>O:</strong> New Orleans (1838–1909).</li>
+        <li><strong>CC:</strong> Carson City, Nevada (1870–1893)—highly sought after by collectors on Morgan silver dollars.</li>
+        <li><strong>C:</strong> Charlotte, North Carolina (1838–1861 gold coins).</li>
+        <li><strong>W:</strong> West Point (1984–present, mostly bullion and special strikes).</li>
+      </ul>
+      <h3>British, Colonial, and World Marks</h3>
+      <p><strong>International coins encode origin through Latin abbreviations, monarch numerals, and tiny privy marks rather than simple city initials.</strong></p>
+      <ul>
+        <li><strong>Britain &amp; Commonwealth:</strong> Royal Mint London sovereigns usually carry no mint mark, whereas branch sovereigns carry <strong>S</strong> (Sydney), <strong>M</strong> (Melbourne), <strong>P</strong> (Perth), <strong>C</strong> (Ottawa), <strong>I</strong> (Bombay/Mumbai), or <strong>SA</strong> (Pretoria). Pennies from 1912–1919 may carry <strong>H</strong> (Heaton Mint, Birmingham) or <strong>KN</strong> (Kings Norton) to the left of the date.</li>
+        <li><strong>France:</strong> Paris uses the letter <strong>A</strong> alongside a cornucopia privy mark; regional historic mints used letters such as B, D, M, or W.</li>
+        <li><strong>Germany:</strong> Imperial and later German coins use mint letters <strong>A</strong> (Berlin), <strong>D</strong> (Munich), <strong>E</strong> (Muldenhütten), <strong>F</strong> (Stuttgart), <strong>G</strong> (Karlsruhe), and <strong>J</strong> (Hamburg).</li>
+        <li><strong>Non-Western Calendars:</strong> Islamic, Ottoman, Japanese, and Thai coins use Hijri or imperial reign dates rather than Gregorian years—for example, Japanese Shōwa or Meiji era numerals, or Arabic-script Hijri year 1327 (1909 CE).</li>
+      </ul>
+      <p>If your coin features unfamiliar heraldry, crowns, or foreign characters alongside silver items, our <a href="https://antiqueidentifier.site/blog/antique-marks-and-symbols-decoding-guide">antique marks and symbols decoding guide</a> and <a href="https://antiqueidentifier.site/blog/antique-silver-hallmarks-explained">antique silver hallmarks guide</a> will help you cross-reference European and British emblems.</p>
+
+      <h2>Safe Metal Tests: Silver, Gold, Bronze, and Clad</h2>
+      <p><strong>Testing a coin's metal composition relies on non-destructive measurements—weight, diameter, magnetism, and acoustic ring—never acid drops or scratching.</strong> Acid kits permanently scar antique surfaces and destroy numismatic premium.</p>
+      <ul>
+        <li><strong>The Magnet Test:</strong> Gold, silver, copper, bronze, and brass are non-magnetic. If a supposed gold or silver coin sticks strongly to a neodymium magnet, it is plated steel or iron (note: some genuine 20th-century base-metal coins, like 1943 US steel cents or Canadian nickel issues, are magnetic by design).</li>
+        <li><strong>Gram Scale &amp; Caliper Check:</strong> Weigh the coin to 0.01 grams on a digital jeweler's scale and measure its diameter in millimeters. A genuine 1878–1921 US Morgan dollar weighs 26.73 grams (90% silver) and measures 38.1 mm; counterfeits often miss weight by 1–4 grams.</li>
+        <li><strong>The Edge Check for Silver:</strong> Pre-1965 US dimes, quarters, and half dollars are 90% silver and show a uniform silver-gray edge. Post-1964 clad coins show a distinct reddish-brown copper band along the reeded rim.</li>
+        <li><strong>Color &amp; Toning Clues:</strong> Natural old silver develops slate-gray, champagne, or subtle rainbow toning in protected areas around lettering. Bronze turns chocolate brown or deep emerald green (stable verdigris), while brass stays muted yellow-brown.</li>
+      </ul>
+
+      <h2>How Coin Condition and Grading Work</h2>
+      <p><strong>Coin grading measures how much original mint luster and surface detail survive on a 1-to-70 scale (the Sheldon scale), and moving up just one grade tier can double or triple a coin's value.</strong> Examine the highest relief points—such as hair curls above the ear, eagle breast feathers, or crown jewels—under raking natural light.</p>
+      <table>
+        <thead><tr><th>Grade Code</th><th>Grade Name</th><th>What to Look For</th></tr></thead>
+        <tbody>
+          <tr><td>P-1 to AG-3</td><td>Poor to About Good</td><td>Design mostly flat; outline and date barely readable; rims worn into lettering</td></tr>
+          <tr><td>G-4 to VG-8</td><td>Good to Very Good</td><td>Major outlines clear, rims intact, lettering readable, fine interior hair or feathers worn smooth</td></tr>
+          <tr><td>F-12 to VF-20</td><td>Fine to Very Fine</td><td>Moderate even wear; half or more of major hair/feather lines visible; bold lettering</td></tr>
+          <tr><td>EF-40 to AU-58</td><td>Extremely Fine to About Uncirculated</td><td>Light wear only on the highest points; traces to significant amounts of original mint luster in protected fields</td></tr>
+          <tr><td>MS-60 to MS-70</td><td>Mint State (Uncirculated)</td><td>Zero circulation wear; full original cartwheel luster; graded higher based on absence of bag marks and strike sharpness</td></tr>
+        </tbody>
+      </table>
+
+      <h2>How to Spot Counterfeit and Altered Antique Coins</h2>
+      <p><strong>Counterfeit antique coins reveal themselves through casting seams, mushy lettering, incorrect weight, and mismatched die details that genuine struck dies never produce.</strong> High-value collectibles—especially US Morgan and Trade dollars, Spanish Colonial pillar dollars (Pieces of Eight), ancient Roman silver, and gold sovereigns—are heavily faked.</p>
+      <ul>
+        <li><strong>Cast Seams &amp; Pitting:</strong> Real milled coins are struck under tons of pressure, producing crisp edges and smooth fields. Cast fakes often leave a faint mold seam along the edge and tiny pin-prick bubbles in the flat fields.</li>
+        <li><strong>Tool Marks Around Dates:</strong> Forgers sometimes shave or solder mint marks (turning a common 1916 Barber dime into a rare 1916-D Mercury, or adding an "S" to a 1909 VDB cent). Inspect the area around the date and mint mark at 10x–20x magnification for disturbed metal or wrong font shapes.</li>
+        <li><strong>Wrong Weight or Thickness:</strong> A counterfeit made of base metal must be thicker than genuine gold or silver to match the weight, or noticeably lighter if kept at the proper thickness.</li>
+        <li><strong>Artificial Toning:</strong> Uniform pitch-black grime or overly bright neon toning that ignores wear patterns suggests chemical aging.</li>
+      </ul>
+      <p>For a wider toolkit on detecting reproductions across estate categories, review our guide on <a href="https://antiqueidentifier.site/blog/how-to-identify-real-vs-fake-antiques">how to identify real vs. fake antiques</a>.</p>
+
+      <h2>Step-by-Step Antique Coin Identification Checklist</h2>
+      <ul>
+        <li>Handle the coin strictly by its edges with clean, dry hands or cotton gloves—never rub the faces.</li>
+        <li>Note the metal color, test gently with a magnet without touching the surface directly, and check the edge (plain, reeded, or lettered).</li>
+        <li>Record exact weight in grams and diameter in millimeters.</li>
+        <li>Photograph both obverse and reverse in angled daylight (no harsh flash) and inspect legends, dates, and mint marks under a 10x loupe.</li>
+        <li>Identify the issuing country, ruler or series, and year (converting Hijri or Asian reign dates if needed).</li>
+        <li>Estimate the wear grade using high relief points and inspect for cleaning hairlines or casting bubbles.</li>
+        <li>Cross-check actual sold prices on PCGS CoinFacts, NGC, or completed auction archives rather than optimistic asking prices.</li>
+      </ul>
+
+      <h2>What Makes an Old Coin Valuable?</h2>
+      <p><strong>An antique coin's value comes from four interacting factors: precious metal melt value, mintage rarity (how few were struck or survive), collector demand, and preservation grade.</strong> Common circulated silver coins—like heavily worn 1921 Morgan dollars or 1964 Washington quarters—usually trade close to their silver bullion value plus a small collector premium. By contrast, low-mintage key dates, transitional errors, and high-grade uncirculated survivors can command hundreds to tens of thousands of dollars.</p>
+      <p>Before selling an estate coin collection or taking a jar of coins to a pawn shop, learn how auction comps and condition multipliers work in our <a href="https://antiqueidentifier.site/blog/how-much-is-my-antique-worth-complete-valuation-guide-2026">complete antique valuation guide</a>.</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <h3>Should I clean an antique coin before identifying or selling it?</h3>
+      <p>No. Never clean, polish, or soak an antique coin in vinegar or baking soda. Cleaning removes natural toning and mint luster, leaving microscopic hairlines that downgrade the coin and dramatically reduce its value to collectors.</p>
+      <h3>What is the easiest way to tell if an old US coin is real silver?</h3>
+      <p>Check the date and the edge. US dimes, quarters, and half dollars dated 1964 and earlier are 90% silver and have a solid silver-gray edge, whereas 1965 and later clad coins show a copper stripe along the reeded rim. Half dollars from 1965 to 1970 are 40% silver.</p>
+      <h3>Are all coins over 100 years old valuable?</h3>
+      <p>No. Many late-19th and early-20th-century bronze and nickel coins—such as worn Indian Head cents, Buffalo nickels, or common Roman late-empire bronzes—were minted in huge numbers and sell for a few dollars unless they are rare mint marks or in uncirculated condition.</p>
+      <h3>How can I identify a coin with foreign or unreadable writing?</h3>
+      <p>Start by recording the coin's weight, diameter, metal color, and central motif (coat of arms, crown, animal, or square hole), then photograph both sides in crisp daylight. You can use an AI visual identifier like Relico to match script and symbols quickly before verifying against standard world coin catalogs.</p>
+      <h3>When should I pay for professional coin grading (PCGS or NGC)?</h3>
+      <p>Third-party slabbed grading is worthwhile when a coin appears to be a key date, high-grade silver or gold issue, or worth more than roughly $150–$200, where authentication and a verified numerical grade protect both buyer and seller.</p>
+
+      <h2>Identify Your Antique Coins With Relico</h2>
+      <p>Sorting through inherited coins, foreign pocket change from an old trunk, or worn ancient bronzes you cannot decipher? Relico makes your first identification effortless. Snap clear photos of both the obverse and reverse in natural light, and Relico analyzes the portrait, legend, symbols, and proportions to suggest the likely country, era, metal type, and estimated market value range—before you ever risk mispricing a hidden rarity.</p>
 
       <h3>Ready to Identify Your Antiques?</h3>
       <p>Download Relico now and start discovering the hidden value in your treasures.</p>

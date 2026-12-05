@@ -1,6 +1,7 @@
 import { blogPosts } from "@/data/blogPosts";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
+import { StoreLinks } from "@/components/StoreLinks";
 import Image from "next/image";
 import Link from "next/link";
 import { Lora, Outfit } from "next/font/google";
@@ -41,6 +42,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         };
     }
 
+    const absImageUrl = post.imageUrl.startsWith("http")
+        ? post.imageUrl
+        : `${baseUrl}${post.imageUrl}`;
+    const parsedDate = new Date(post.date);
+    const publishedTime = Number.isNaN(parsedDate.getTime()) ? undefined : parsedDate.toISOString();
+    const parsedModified = post.updated ? new Date(post.updated) : parsedDate;
+    const modifiedTime = Number.isNaN(parsedModified.getTime()) ? publishedTime : parsedModified.toISOString();
+
     return {
         title: { absolute: post.title.length > 50 ? post.title : `${post.title} | Relico` },
         description: post.excerpt,
@@ -58,12 +67,21 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
             url: `${baseUrl}/blog/${post.slug}`,
             title: `${post.title} | Relico Blog`,
             description: post.excerpt,
+            publishedTime,
+            modifiedTime,
+            authors: [authorProfile.name],
             images: [
                 {
-                    url: post.imageUrl,
+                    url: absImageUrl,
                     alt: post.title,
                 },
             ],
+        },
+        twitter: {
+            card: "summary_large_image",
+            title: post.title,
+            description: post.excerpt,
+            images: [absImageUrl],
         },
     };
 }
@@ -196,12 +214,16 @@ export default async function BlogPost({ params }: Props) {
     ]
 }`;
 
+    const absImageUrl = post.imageUrl.startsWith("http")
+        ? post.imageUrl
+        : `${baseUrl}${post.imageUrl}`;
+
     const blogPostingSchema = {
         "@context": "https://schema.org",
         "@type": "BlogPosting",
         headline: post.title,
         description: post.excerpt,
-        image: [post.imageUrl],
+        image: [absImageUrl],
         datePublished,
         dateModified,
         author: {
@@ -333,6 +355,19 @@ export default async function BlogPost({ params }: Props) {
               prose-img:rounded-xl"
                             dangerouslySetInnerHTML={{ __html: post.content }}
                         />
+
+                        <aside className="mt-14 rounded-2xl border border-gold/25 bg-white p-6 md:p-8 shadow-sm">
+                            <p className="text-xs font-semibold uppercase tracking-widest text-gold mb-2">
+                                Instant AI Appraisal
+                            </p>
+                            <h2 className="text-2xl font-serif font-bold text-brown-dark mb-2">
+                                Identify Your Piece in Seconds with Relico
+                            </h2>
+                            <p className="text-brown-dark/75 text-sm md:text-base mb-5 leading-relaxed">
+                                Snap a clear photo to check likely maker, era, origin, and estimated market value directly from your phone.
+                            </p>
+                            <StoreLinks />
+                        </aside>
                     </div>
                 )}
 

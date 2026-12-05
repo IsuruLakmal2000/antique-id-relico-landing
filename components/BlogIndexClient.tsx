@@ -1,5 +1,6 @@
 "use client";
 
+import { useMemo, useState } from "react";
 import { blogPosts } from "@/data/blogPosts";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
@@ -11,6 +12,17 @@ import { ArrowRight, Calendar, User } from "lucide-react";
 
 export function BlogIndexClient() {
     const authorHref = "/authors/isuru";
+    const [selectedCategory, setSelectedCategory] = useState<string>("All");
+
+    const categories = useMemo(() => {
+        const unique = Array.from(new Set(blogPosts.map((p) => p.category)));
+        return ["All", ...unique];
+    }, []);
+
+    const filteredPosts = useMemo(() => {
+        if (selectedCategory === "All") return blogPosts;
+        return blogPosts.filter((p) => p.category === selectedCategory);
+    }, [selectedCategory]);
 
     return (
         <main className="min-h-screen bg-cream selection:bg-gold/30">
@@ -34,8 +46,28 @@ export function BlogIndexClient() {
                     </motion.p>
                 </div>
 
+                <div className="flex flex-wrap justify-center gap-2 mb-12" role="tablist" aria-label="Filter articles by category">
+                    {categories.map((category) => {
+                        const isActive = selectedCategory === category;
+                        return (
+                            <button
+                                key={category}
+                                type="button"
+                                onClick={() => setSelectedCategory(category)}
+                                className={`px-4 py-1.5 rounded-full text-sm font-medium transition-colors border ${
+                                    isActive
+                                        ? "bg-brown-dark text-cream border-brown-dark"
+                                        : "bg-white text-brown-dark/75 border-gold/20 hover:border-gold/50 hover:text-brown-dark"
+                                }`}
+                            >
+                                {category}
+                            </button>
+                        );
+                    })}
+                </div>
+
                 <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                    {blogPosts.map((post, index) => (
+                    {filteredPosts.map((post, index) => (
                         <motion.article
                             key={post.id}
                             initial={{ opacity: 0, y: 20 }}

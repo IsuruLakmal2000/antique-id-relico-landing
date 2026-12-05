@@ -55,3 +55,13 @@ Cadence: 1 article / 2 days. Check this file first to avoid cannibalization and 
 ## 2026-12-03
 | 2026-12-03 | antique-prints-identification-engraving-etching-lithograph | antique prints identification | Prints | ~1,250 words, table, checklist, FAQ x5, links to is-something-antique, valuation, real-vs-fake. Added to collectibles cluster. Image reused (no network). |
 - Backlog next: cameras, coins, Sri Lanka/South Asia antiques. Still no analytics access.
+
+## 2026-12-05
+| 2026-12-05 | how-to-identify-antique-coins-guide | how to identify antique coins | Coins | ~2,079 words, 2 tables (era manufacturing methods + Sheldon 1-70 grading), mint marks (US/UK/Commonwealth/EU/non-Western), non-destructive metal tests, counterfeit detection, checklist, FAQ x5, 5 internal links (is-something-antique, marks-decoding, silver-hallmarks, real-vs-fake, valuation). Custom workbench artwork saved to `public/blog/how-to-identify-antique-coins.jpg`. Added to collectibles cluster. |
+- Site & conversion improvements shipped:
+  - Fixed `next.config.ts` `images.remotePatterns` (`antiqueidentifier.site`) and switched custom blog artwork paths to local `/blog/...` with absolute URL normalization in `app/blog/[slug]/page.tsx` for OG, Twitter cards, and `BlogPosting` JSON-LD.
+  - Fixed 3 internal links in older posts (clocks, pottery-vs-porcelain, prints) that pointed to 301-redirected merged slugs so they link directly to canonical pillar URLs.
+  - Added interactive category filter pills on `/blog` (`components/BlogIndexClient.tsx`) to improve topic discovery and dwell time.
+  - Added `<StoreLinks />` instant-appraisal conversion card at the bottom of blog articles (`app/blog/[slug]/page.tsx`) plus `twitter` `summary_large_image` and `publishedTime`/`modifiedTime` OpenGraph fields.
+  - Updated `/blog` `lastModified` in `app/sitemap.ts` dynamically from the newest post date.
+- Backlog next: vintage cameras identification & valuation, antique bronze vs brass vs copper (and spelter), pocket watches, Sri Lanka / South Asia colonial & Dutch-era antiques. Still no GA/PostHog API access in environment; monitor Search Console & App Store Connect campaign `ct=relico-landing`.
