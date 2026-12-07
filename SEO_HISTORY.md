@@ -65,3 +65,7 @@ Cadence: 1 article / 2 days. Check this file first to avoid cannibalization and 
   - Added `<StoreLinks />` instant-appraisal conversion card at the bottom of blog articles (`app/blog/[slug]/page.tsx`) plus `twitter` `summary_large_image` and `publishedTime`/`modifiedTime` OpenGraph fields.
   - Updated `/blog` `lastModified` in `app/sitemap.ts` dynamically from the newest post date.
 - Backlog next: vintage cameras identification & valuation, antique bronze vs brass vs copper (and spelter), pocket watches, Sri Lanka / South Asia colonial & Dutch-era antiques. Still no GA/PostHog API access in environment; monitor Search Console & App Store Connect campaign `ct=relico-landing`.
+
+## 2026-12-07
+| 2026-12-07 | how-to-identify-antique-cameras-guide | how to identify antique cameras | Cameras | ~1,570 words, 2 tables, checklist, FAQ x5, links to is-something-antique, marks-decoding, real-vs-fake, valuation, clocks. Added to collectibles cluster. Image generator was at capacity, so a hand-coded SVG engraving-style plate is used (public/blog/how-to-identify-antique-cameras.svg); replace with custom art later. |
+- Backlog next: Sri Lanka/South Asia antiques, antique glass bottles, vintage watches, antique silverware patterns. Still no analytics access.

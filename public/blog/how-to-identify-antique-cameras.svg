@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Antique engraving of a wooden folding bellows plate camera on a tripod">
+<defs><pattern id="h" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#5a3d22" stroke-width="1.2" opacity=".55"/></pattern>
+<radialGradient id="p" cx="50%" cy="45%" r="75%"><stop offset="0" stop-color="#f1e3c4"/><stop offset="1" stop-color="#d4b98a"/></radialGradient></defs>
+<rect width="1200" height="675" fill="url(#p)"/>
+<rect x="30" y="30" width="1140" height="615" fill="none" stroke="#5a3d22" stroke-width="4"/>
+<rect x="42" y="42" width="1116" height="591" fill="none" stroke="#5a3d22" stroke-width="1.5"/>
+<g stroke="#3b2814" stroke-width="5" fill="none" stroke-linecap="round"><path d="M600 470 L430 610M600 470 L770 610M600 470 L600 615"/></g>
+<g stroke="#3b2814" stroke-width="3" fill="#c9a76f">
+<rect x="360" y="250" width="150" height="210" rx="6"/><rect x="360" y="250" width="150" height="210" rx="6" fill="url(#h)"/>
+<path d="M510 275 L680 305 L680 405 L510 435 Z" fill="#a98756"/><path d="M510 275 L680 305 L680 405 L510 435 Z" fill="url(#h)"/>
+<path d="M530 280 V430M550 284 V426M570 288 V422M590 292 V418M610 296 V414M630 299 V411M650 302 V408" fill="none" stroke-width="2"/>
+<rect x="680" y="285" width="40" height="140" rx="4" fill="#d6b987"/>
+<circle cx="745" cy="355" r="52" fill="#8a6a3c"/><circle cx="745" cy="355" r="38" fill="#2b1d10"/><circle cx="745" cy="355" r="24" fill="#6c7f86"/><circle cx="735" cy="345" r="7" fill="#e8f0f2" stroke="none"/>
+<rect x="395" y="215" width="80" height="35" rx="4" fill="#d6b987"/>
+</g>
+<path d="M360 250 L600 470" stroke="#3b2814" stroke-width="0"/>
+<text x="600" y="115" text-anchor="middle" font-family="Georgia,serif" font-size="46" fill="#3b2814" letter-spacing="6">THE FOLDING PLATE CAMERA</text>
+<text x="600" y="160" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="24" fill="#5a3d22">Mahogany body, brass lens, leather bellows, circa 1895</text>
+<text x="600" y="648" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#5a3d22">Plate XII — Relico Antique Archive</text>
+</svg>

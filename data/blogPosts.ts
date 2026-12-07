@@ -3063,6 +3063,124 @@ const baseBlogPosts: BlogPost[] = [
       <p>Download Relico now and start discovering the hidden value in your treasures.</p>
       <p><a href="https://apps.apple.com/app/apple-store/id6755323659?pt=127969199&ct=relico-landing&mt=8">Download on the App Store</a> | <a href="https://play.google.com/store/apps/details?id=com.circularx.antiqueidapp&pcampaignid=web_share">Get it on Google Play</a></p>
     `
+  },
+  {
+    id: "22",
+    title: "How to Identify Antique Cameras: Eras, Makers, Serial Numbers & Value",
+    slug: "how-to-identify-antique-cameras-guide",
+    excerpt: "Learn how to identify antique cameras step by step: date them by film format and process, read lens and serial markings, spot fakes and married parts, and estimate value.",
+    author: "Relico Editorial Team",
+    date: "December 7, 2026",
+    readTime: "9 min read",
+    category: "Cameras",
+    imageUrl: "/blog/how-to-identify-antique-cameras.svg",
+    content: `
+      <h2>How Do You Identify an Antique Camera?</h2>
+      <p><strong>To identify an antique camera, check five things in order: the body construction (wood, brass, or early metal and plastic), the film or plate format it takes, the lens and shutter markings, the maker's name and serial number, and the viewing system.</strong> Together these clues place the camera in one of three broad eras: the plate era (1839 to about 1888), the roll-film era (1888 to the 1930s), and the mid-century precision era (1930s to 1960s).</p>
+      <p>Cameras turn up constantly in attics, estate sales, and inherited boxes. They are also among the most misdated antiques, because a camera sold in 1955 can look "old" while a 1905 box camera can look plain and cheap. If you are unsure whether the piece is old enough to count as an antique at all, start with our guide on <a href="https://antiqueidentifier.site/blog/how-do-you-know-if-something-is-antique">how to know if something is antique</a>, then come back here for camera-specific tests.</p>
+      <blockquote>Quick rule: if the camera needs sheet film, glass plates, or a dark cloth, it is almost certainly pre-1930. If it uses 120, 127, or 35mm film in a metal body with a serial-numbered lens, it is usually 1920 to 1970.</blockquote>
+
+      <h2>What Are the Main Eras of Antique Cameras?</h2>
+      <p><strong>Antique camera eras are defined by the photographic process they were built for, because the process dictated the body shape, size, and materials.</strong> Knowing the process narrows the date range faster than any other single clue.</p>
+      <table>
+        <thead><tr><th>Era</th><th>Dates</th><th>Process / Format</th><th>Typical Look</th></tr></thead>
+        <tbody>
+          <tr><td>Daguerreotype and early plate</td><td>1839 to 1860s</td><td>Silvered copper plates, wet collodion glass</td><td>Sliding wooden boxes, brass lenses with no shutter</td></tr>
+          <tr><td>Field and studio view cameras</td><td>1850s to 1900s</td><td>Wet then dry glass plates</td><td>Mahogany or walnut, leather bellows, brass fittings</td></tr>
+          <tr><td>Detective and box cameras</td><td>1888 to 1930s</td><td>Roll film (Kodak No. 1, 1888; Brownie, 1900)</td><td>Leatherette box, simple lens, wind key</td></tr>
+          <tr><td>Folding bellows cameras</td><td>1890s to 1950s</td><td>Roll film 120, 116, 127, 620</td><td>Hinged front, struts, folding viewfinder</td></tr>
+          <tr><td>Early 35mm and twin-lens reflex</td><td>1925 to 1960s</td><td>35mm cassette, 120 roll film</td><td>Chrome or black enamel, rangefinder, serial-numbered lens</td></tr>
+        </tbody>
+      </table>
+      <p>The Eastman Kodak No. 1 of 1888 was sold pre-loaded with 100 exposures, and the one-dollar Brownie of 1900 put photography in the hands of ordinary families. Those two dates mark the shift from professional equipment to mass-market collectibles.</p>
+
+      <h2>How Do You Read Camera Markings and Serial Numbers?</h2>
+      <p><strong>Camera markings are the engraved or stamped names, model numbers, and serial numbers found on the lens ring, shutter plate, top plate, and film-door interior.</strong> Many makers recorded production in serial ranges, so a number plus a brand often gives a production year within a year or two.</p>
+      <ul>
+        <li><strong>Lens barrel:</strong> look for the maker, focal length (such as 75mm), maximum aperture (such as f/3.5), and a separate lens serial number. Lens and body serials sometimes differ, and a mismatch can mean a replacement lens.</li>
+        <li><strong>Shutter:</strong> names like Compur, Prontor, Ilex, and Wollensak appear on the shutter ring. Compur shutters, for example, were widely fitted to German cameras from about 1912 onward.</li>
+        <li><strong>Top plate and back:</strong> engraved branding, patent dates, and "Made in" country lines. "Made in Occupied Japan" dates a camera to 1945 to 1952, while "Made in West Germany" means 1949 to 1990.</li>
+        <li><strong>Film door interior:</strong> often shows the film type, such as 120 or 620, and frame counter windows.</li>
+      </ul>
+      <p>Reading these marks follows the same logic as other maker's marks, which we cover in our <a href="https://antiqueidentifier.site/blog/antique-marks-and-symbols-decoding-guide">guide to decoding antique marks and symbols</a>.</p>
+
+      <h2>Which Camera Makers Are Most Collectible?</h2>
+      <p><strong>The most collectible antique camera makers are those with a documented history, high build quality, and limited production runs.</strong> Brand matters, but model and condition matter more.</p>
+      <table>
+        <thead><tr><th>Maker</th><th>Origin</th><th>Known For</th><th>Collector Notes</th></tr></thead>
+        <tbody>
+          <tr><td>Kodak (Eastman Kodak)</td><td>Rochester, USA</td><td>Box cameras, Brownies, Folding Pocket Kodaks</td><td>Common models are cheap; early No. 1 and rare colors are valuable</td></tr>
+          <tr><td>Leica (Leitz)</td><td>Wetzlar, Germany</td><td>Leica I (1925), rangefinders</td><td>Early serials and special editions are highly valued; fakes exist</td></tr>
+          <tr><td>Voigtländer</td><td>Vienna, then Germany</td><td>Optics, folding cameras, the 1840 Metallkamera</td><td>One of the oldest names, founded 1756</td></tr>
+          <tr><td>Zeiss Ikon</td><td>Dresden and Stuttgart, Germany</td><td>Contax, Ikonta folders</td><td>Strong collector base, good lenses</td></tr>
+          <tr><td>Thornton-Pickard</td><td>Altrincham, England</td><td>Mahogany field cameras, focal-plane shutters</td><td>British plate-era favorite with brass fittings</td></tr>
+          <tr><td>Graflex</td><td>Rochester, USA</td><td>Press and SLR cameras from 1912</td><td>Robust, usable, steady demand</td></tr>
+        </tbody>
+      </table>
+      <p>Regional style helps too. English plate cameras favor polished mahogany and lacquered brass, German cameras favor precision engineering and chrome, and Japanese cameras of the late 1940s to 1950s often copied German designs before developing their own.</p>
+
+      <h2>How Can You Tell a Genuine Antique Camera From a Reproduction or Fake?</h2>
+      <p><strong>A genuine antique camera shows consistent age across wood, metal, leather, and glass, while fakes and "married" cameras mix parts that do not match.</strong> The most common problems are re-skinned bodies, replacement lenses, and fake engravings added to boost value.</p>
+      <ol>
+        <li><strong>Check wear patterns.</strong> Real use wears edges, wind knobs, and the base plate. Fresh scratches over clean metal suggest artificial distressing.</li>
+        <li><strong>Check leatherette and leather.</strong> Original coverings shrink and crack at the corners. Perfect, glossy covering on a 1900 camera is usually a re-skin.</li>
+        <li><strong>Compare screws and fasteners.</strong> Modern Phillips screws on a pre-1930 body point to a repair or reproduction.</li>
+        <li><strong>Verify serial plausibility.</strong> Serial numbers should match the maker's known ranges. Leica copies, including Soviet FED and Zorki cameras, are legitimate collectibles but are sometimes falsely re-engraved as German originals.</li>
+        <li><strong>Inspect the lens.</strong> Check for haze, fungus, and cleaning marks, and see that the lens style matches the camera era.</li>
+      </ol>
+      <p>For general fake-detection principles that apply to cameras as well, see our guide on <a href="https://antiqueidentifier.site/blog/how-to-identify-real-vs-fake-antiques">how to identify real vs fake antiques</a>.</p>
+
+      <h2>How Much Is an Antique Camera Worth?</h2>
+      <p><strong>Antique camera value depends on rarity, maker, completeness, working condition, and provenance.</strong> Most box cameras and folding Kodaks sell for roughly $15 to $60, while rare plate cameras, early Leicas, and cameras with documented history can reach into the thousands.</p>
+      <ul>
+        <li><strong>Complete with original lens and case:</strong> adds significantly over body-only examples.</li>
+        <li><strong>Working shutter and clean glass:</strong> collectors and users pay more for cameras that function.</li>
+        <li><strong>Original boxes and manuals:</strong> can double the value of mid-century models.</li>
+        <li><strong>Documented provenance:</strong> a camera linked to a known photographer, expedition, or event carries a strong premium.</li>
+      </ul>
+      <p>Always check recently sold auction results rather than asking prices. Our <a href="https://antiqueidentifier.site/blog/how-much-is-my-antique-worth-complete-valuation-guide-2026">complete antique valuation guide</a> explains how to find and compare realistic comparables.</p>
+
+      <h2>How Should You Care for and Store an Antique Camera?</h2>
+      <p><strong>The best way to care for an antique camera is to store it dry, dust-free, and out of direct light, and to avoid over-cleaning.</strong> Humidity is the main enemy because it causes lens fungus and corrodes metal.</p>
+      <ul>
+        <li>Keep at 40 to 50 percent relative humidity with a few silica gel packets in the case.</li>
+        <li>Wipe bodies with a dry microfiber cloth only; avoid household polishes on brass or leather.</li>
+        <li>Never force a stuck shutter, wind knob, or focusing helical. Seek a repair specialist.</li>
+        <li>Remove old batteries from any later electric models to prevent acid leaks.</li>
+        <li>Store folding cameras slightly open or with the bellows relaxed to avoid cracking creases.</li>
+      </ul>
+      <p>If the camera is a timepiece-style precision mechanism, many of the same storage principles apply as for those in our <a href="https://antiqueidentifier.site/blog/how-to-identify-antique-clocks-guide">antique clocks guide</a>.</p>
+
+      <h2>Antique Camera Identification Checklist</h2>
+      <ul>
+        <li>Record maker, model, lens name, focal length, and aperture.</li>
+        <li>Note all serial numbers (body, lens, shutter) and photograph them.</li>
+        <li>Measure film format by inspecting the film chamber or take-up spool.</li>
+        <li>Photograph from the front, back, top, base, and inside the film door.</li>
+        <li>Test the shutter gently at several speeds without forcing.</li>
+        <li>Look for repairs, replaced parts, or mismatched screws.</li>
+        <li>Compare with sold auction listings of the exact model.</li>
+      </ul>
+
+      <h2>Frequently Asked Questions About Antique Cameras</h2>
+      <h3>How old is an antique camera?</h3>
+      <p>By common antique rules a camera is antique at 100 years old or more, which today means made before about 1926. Cameras from 1926 to 1975 are usually described as vintage rather than antique, though dealers use the terms loosely.</p>
+      <h3>What is the oldest type of camera I might find?</h3>
+      <p>The oldest cameras collectors realistically find are wooden plate cameras from the 1850s to 1880s. True daguerreotype-era cameras from 1839 to the 1850s are museum-level rarities.</p>
+      <h3>Are old box cameras worth anything?</h3>
+      <p>Most Kodak Brownie and other box cameras are worth $10 to $40. Early models, uncommon colors, and special editions can be worth more, especially in boxed, clean condition.</p>
+      <h3>Can an antique camera still take photos?</h3>
+      <p>Many can. Cameras using 120 film still work with modern film, while 127, 116, and 620 cameras need respooled or custom-cut film. Plate cameras can be adapted to sheet film.</p>
+      <h3>How do I find out the year my camera was made?</h3>
+      <p>Look up the serial number of the maker, check the lens and shutter style, and consult a camera database. Phrases like "Made in Occupied Japan" or "West Germany" also give firm date ranges.</p>
+
+      <h2>Identify Your Antique Camera With Relico</h2>
+      <p>Not sure whether your camera is a common 1950s model or a rare plate-era find? Relico helps you start with confidence. Photograph the camera from the front, top, and lens ring, and the app suggests the likely maker, era, and estimated value range, so you know what to research next.</p>
+
+      <h3>Ready to Identify Your Antiques?</h3>
+      <p>Download Relico now and start discovering the hidden value in your treasures.</p>
+      <p><a href="https://apps.apple.com/app/apple-store/id6755323659?pt=127969199&ct=relico-landing&mt=8">Download on the App Store</a> | <a href="https://play.google.com/store/apps/details?id=com.circularx.antiqueidapp&pcampaignid=web_share">Get it on Google Play</a></p>
+    `
   }
 ];
 
