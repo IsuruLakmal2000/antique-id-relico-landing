@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Antique engraving of a cast metal candlestick with three metal ingots labelled bronze, brass and copper">
+<defs><pattern id="h" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#5a3d22" stroke-width="1.2" opacity=".5"/></pattern>
+<radialGradient id="p" cx="50%" cy="45%" r="75%"><stop offset="0" stop-color="#f1e3c4"/><stop offset="1" stop-color="#d4b98a"/></radialGradient></defs>
+<rect width="1200" height="675" fill="url(#p)"/>
+<rect x="30" y="30" width="1140" height="615" fill="none" stroke="#5a3d22" stroke-width="4"/>
+<rect x="42" y="42" width="1116" height="591" fill="none" stroke="#5a3d22" stroke-width="1.5"/>
+<g stroke="#3b2814" stroke-width="3" fill="#b88a4a">
+<ellipse cx="420" cy="560" rx="120" ry="28"/><path d="M370 555 Q390 470 405 430 Q380 400 410 370 Q395 330 420 300 Q445 330 430 370 Q460 400 435 430 Q450 470 470 555 Z"/>
+<rect x="395" y="210" width="50" height="90" rx="6" fill="#c9a76f"/><ellipse cx="420" cy="210" rx="30" ry="9" fill="#d6b987"/>
+<path d="M420 205 Q408 170 420 140 Q432 170 420 205Z" fill="#e8d3a2"/>
+<path d="M370 555 Q390 470 405 430 Q380 400 410 370 Q395 330 420 300 Q445 330 430 370 Q460 400 435 430 Q450 470 470 555 Z" fill="url(#h)"/></g>
+<g stroke="#3b2814" stroke-width="3">
+<path d="M720 520 L860 520 L890 570 L690 570 Z" fill="#9a6a3a"/><path d="M720 520 L860 520 L890 570 L690 570 Z" fill="url(#h)"/>
+<path d="M830 420 L970 420 L1000 470 L800 470 Z" fill="#d1ad5c"/><path d="M830 420 L970 420 L1000 470 L800 470 Z" fill="url(#h)"/>
+<path d="M720 320 L860 320 L890 370 L690 370 Z" fill="#b5703f"/><path d="M720 320 L860 320 L890 370 L690 370 Z" fill="url(#h)"/></g>
+<g font-family="Georgia,serif" font-size="26" fill="#3b2814" font-style="italic"><text x="740" y="305">Copper</text><text x="855" y="405">Brass</text><text x="745" y="505">Bronze</text></g>
+<text x="600" y="95" text-anchor="middle" font-family="Georgia,serif" font-size="34" fill="#3b2814">Plate: Cast Alloys of the Foundry</text>
+</svg>

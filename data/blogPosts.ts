@@ -3181,6 +3181,123 @@ const baseBlogPosts: BlogPost[] = [
       <p>Download Relico now and start discovering the hidden value in your treasures.</p>
       <p><a href="https://apps.apple.com/app/apple-store/id6755323659?pt=127969199&ct=relico-landing&mt=8">Download on the App Store</a> | <a href="https://play.google.com/store/apps/details?id=com.circularx.antiqueidapp&pcampaignid=web_share">Get it on Google Play</a></p>
     `
+  },
+  {
+    id: "23",
+    title: "Antique Bronze vs Brass vs Copper: How to Tell the Difference",
+    slug: "antique-bronze-vs-brass-vs-copper-how-to-tell",
+    excerpt: "Learn how to tell antique bronze, brass and copper apart with simple home tests, patina clues, spelter warnings, regional styles and value guidance.",
+    author: "Relico Editorial Team",
+    date: "December 9, 2026",
+    readTime: "8 min read",
+    category: "Metalwork",
+    imageUrl: "/blog/antique-bronze-vs-brass-vs-copper.svg",
+    content: `
+      <h2>How Do You Tell Antique Bronze, Brass and Copper Apart?</h2>
+      <p><strong>Antique bronze is an alloy of copper and tin, brass is an alloy of copper and zinc, and copper is the pure red metal itself.</strong> You can separate them with four quick checks: colour of a fresh scratch, weight and sound, casting and tooling marks, and the type of patina. Getting this right matters because the metal changes the age, the maker and the value of a piece.</p>
+      <p>Candlesticks, door furniture, statuettes, bells, kettles and mortars turn up in almost every house clearance, and they are routinely mislabelled. A heavy dark figure may be bronze, but it may equally be painted spelter, a cheap zinc-based alloy. Before you assume age, read our guide on <a href="https://antiqueidentifier.site/blog/how-do-you-know-if-something-is-antique">how to know if something is antique</a>, then use the tests below.</p>
+      <blockquote>Quick rule: red or pink metal is copper or a copper-rich bronze, golden yellow metal is brass, and brown-black metal with a dull grey core under the paint is often spelter.</blockquote>
+
+      <h2>What Is Antique Bronze?</h2>
+      <p><strong>Bronze is a copper alloy containing roughly 8 to 12 percent tin, historically used for sculpture, bells, weapons, coins and architectural fittings.</strong> It has been cast for over 5,000 years, which is why it dominates fine sculpture, from Chinese ritual vessels to French Barbizon animal figures.</p>
+      <h3>How to recognise real bronze</h3>
+      <ul>
+        <li><strong>Colour of fresh metal:</strong> warm reddish-gold to chocolate brown, never bright lemon yellow.</li>
+        <li><strong>Patina:</strong> a natural bronze patina builds slowly, in brown, green or blue-green, and sits in recesses. Artificial patinas are even and sprayed on.</li>
+        <li><strong>Weight:</strong> bronze is dense, and a small statue feels heavier than it looks.</li>
+        <li><strong>Casting method:</strong> lost-wax pieces are hollow with thin, even walls, while sand-cast pieces show a slightly rough interior.</li>
+        <li><strong>Foundry marks:</strong> look for a foundry stamp, a signature on the base, or an edition number, which usually point to later 19th and 20th century work.</li>
+      </ul>
+
+      <h2>What Is Antique Brass?</h2>
+      <p><strong>Brass is an alloy of copper and zinc, usually 55 to 70 percent copper, and it has a bright, golden-yellow colour that is easy to machine, stamp and spin.</strong> Brass became the standard metal for domestic objects in Britain and Europe from the 17th century onward, and for scientific instruments, ship fittings and lighting in the Victorian era.</p>
+      <h3>How to recognise real brass</h3>
+      <ul>
+        <li><strong>Colour:</strong> yellow when polished, dull brown or dark yellow when aged. Lacquered brass often has a plastic-like gloss.</li>
+        <li><strong>Construction clues:</strong> pre-1850 brass was often hand-cast and filed, so you will see file marks and uneven seams. Machine-spun or stamped brass with perfect symmetry points to 1860 or later.</li>
+        <li><strong>Screws:</strong> hand-cut screws with off-centre slots suggest older work, while identical, sharp-threaded screws suggest 20th century repair or manufacture.</li>
+        <li><strong>Solid versus plated:</strong> scratch an unseen spot. Solid brass stays yellow, while plate reveals a silvery or reddish layer.</li>
+      </ul>
+
+      <h2>What Is Antique Copper?</h2>
+      <p><strong>Copper is the unalloyed metal with a distinctive salmon-red colour, high weight and excellent heat conduction, which is why it was used for cookware, kettles, stills, warming pans and roofing.</strong> Antique copper that has been left alone turns brown and then forms green verdigris in damp conditions.</p>
+      <ul>
+        <li><strong>Colour:</strong> a pink to orange-red shine when cleaned, with a deep chocolate patina when old.</li>
+        <li><strong>Tinning:</strong> old cookware is often lined with tin, which wears away to show copper. A replated modern lining suggests restoration.</li>
+        <li><strong>Joins:</strong> hand-riveted handles and dovetailed seams are typical of the 18th and 19th centuries, whereas welded seams indicate the 20th century.</li>
+      </ul>
+
+      <h2>Bronze vs Brass vs Copper: Comparison Table</h2>
+      <table>
+        <thead><tr><th>Feature</th><th>Bronze</th><th>Brass</th><th>Copper</th></tr></thead>
+        <tbody>
+          <tr><td>Main composition</td><td>Copper + tin</td><td>Copper + zinc</td><td>Nearly pure copper</td></tr>
+          <tr><td>Fresh-cut colour</td><td>Reddish brown to gold</td><td>Bright yellow</td><td>Salmon red</td></tr>
+          <tr><td>Typical patina</td><td>Brown, green, blue-green</td><td>Dark brown, greenish spots</td><td>Chocolate brown, green verdigris</td></tr>
+          <tr><td>Typical uses</td><td>Sculpture, bells, coins</td><td>Candlesticks, hardware, instruments</td><td>Cookware, kettles, roofing</td></tr>
+          <tr><td>Sound when tapped</td><td>Deep, long ring</td><td>Bright, shorter ring</td><td>Soft, dull tone</td></tr>
+          <tr><td>Magnetic</td><td>No</td><td>No</td><td>No</td></tr>
+        </tbody>
+      </table>
+
+      <h2>What Simple Tests Identify the Metal at Home?</h2>
+      <p><strong>The best non-destructive home tests are the magnet test, the scratch test, the weight test and the sound test.</strong> None of them damages the object, and together they eliminate most fakes.</p>
+      <ol>
+        <li><strong>Magnet test:</strong> bronze, brass and copper are not magnetic. If a magnet sticks, the piece is iron, steel or plated steel.</li>
+        <li><strong>Scratch test:</strong> scratch lightly on the underside. Yellow means brass, red means copper or bronze, grey means spelter or pewter.</li>
+        <li><strong>Weight test:</strong> compare with an object of similar size. Spelter feels lighter and more brittle than bronze.</li>
+        <li><strong>Sound test:</strong> tap with a fingernail. A clear ring suggests solid cast metal, and a dull thud suggests a filled or hollow cheap alloy.</li>
+        <li><strong>Base test:</strong> check the underside for how the piece is finished. Real bronzes have tooling and chasing marks, and fakes show rough, uniform casting seams.</li>
+      </ol>
+      <p>Never clean an antique with strong polish before testing. Removing the patina can remove a large part of the value, as explained in our guide to <a href="https://antiqueidentifier.site/blog/how-to-identify-real-vs-fake-antiques">spotting real and fake antiques</a>.</p>
+
+      <h2>How Can You Spot Spelter and Fake Bronze?</h2>
+      <p><strong>Spelter is a zinc-based white metal that was cast and painted to imitate bronze, particularly in the late 19th century, and it is the most common bronze imitation.</strong> The key give-away is a silvery-grey metal visible where the paint chips off the base or edges.</p>
+      <ul>
+        <li>Paint or bronzing powder rubs off on a damp cloth.</li>
+        <li>The casting is lighter, and edges are soft and rounded.</li>
+        <li>Seams are filled with filler rather than chased away.</li>
+        <li>Modern resin or cold-cast bronze pieces feel warm to the touch, and they are very light.</li>
+      </ul>
+
+      <h2>How Do Regions and Eras Affect Identification?</h2>
+      <p><strong>Regional metalworking traditions leave recognisable fingerprints in colour, ornament and technique.</strong> Knowing where a piece was likely made narrows the dating considerably.</p>
+      <ul>
+        <li><strong>Britain:</strong> Georgian and Victorian brass candlesticks, fire irons and scientific instruments, usually unmarked but with hand-finished details.</li>
+        <li><strong>France:</strong> 19th century animalier and Beaux-Arts bronzes, frequently signed with foundry seals such as Barbedienne, and high-quality chasing.</li>
+        <li><strong>China and Japan:</strong> archaic-style ritual bronzes and Meiji-era bronze vases with inlaid details, where the patina and casting quality are crucial for judging age.</li>
+        <li><strong>India and South Asia:</strong> lost-wax devotional bronzes, such as Chola-style deities, and brass temple lamps and household vessels, made in many regional styles.</li>
+        <li><strong>Southeast Asia:</strong> brass and bronze kitchenware, gongs and betel-nut sets with locally distinctive designs.</li>
+      </ul>
+      <p>For marks and stamps on the base, see our guide to <a href="https://antiqueidentifier.site/blog/antique-marks-and-symbols-decoding-guide">decoding antique marks and symbols</a>.</p>
+
+      <h2>How Much Are Antique Bronze, Brass and Copper Worth?</h2>
+      <p><strong>Value depends on maker, age, quality of casting, condition of the patina and rarity, not on the metal weight.</strong> A signed 19th century French bronze can sell for thousands, while a common brass candlestick may sell for $20 to $60. Copper kettles and cookware usually fall between $30 and $150, unless they are early or a rare form.</p>
+      <ul>
+        <li><strong>Raises value:</strong> signatures, foundry marks, original patina, rare subject and limited editions.</li>
+        <li><strong>Lowers value:</strong> over-polishing, replaced parts, repairs, re-lacquering and drilled holes for electrification.</li>
+      </ul>
+      <p>For a deeper method, read <a href="https://antiqueidentifier.site/blog/how-to-find-the-value-of-an-antique-expert-explained">how to find the value of an antique</a>.</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <h3>Is bronze more valuable than brass?</h3>
+      <p>Usually yes in sculpture, because bronze is the traditional medium of fine art casting. For household objects the maker and age matter more than whether the object is brass or bronze.</p>
+      <h3>Does antique brass turn green?</h3>
+      <p>Brass tarnishes brown and can form green spots in damp conditions, but heavy blue-green patina is more typical of bronze and copper.</p>
+      <h3>Should I polish antique bronze or brass?</h3>
+      <p>Avoid aggressive polishing. Clean with a soft dry cloth and a little mild soap. Removing the original patina can substantially reduce the value of collectable pieces.</p>
+      <h3>How do I know if a statue is bronze or spelter?</h3>
+      <p>Scratch an inconspicuous spot on the base. Reddish-gold metal indicates bronze, and silvery-grey metal under the paint indicates spelter. Bronze is also heavier.</p>
+      <h3>Are bronze, brass and copper magnetic?</h3>
+      <p>No. If a magnet sticks firmly, the object is iron or steel, or it has a steel core under a plated finish.</p>
+
+      <h2>Identify Your Metalwork With Relico</h2>
+      <p>Not sure whether your candlestick, statue or kettle is bronze, brass or spelter? Relico helps you start with confidence. Photograph the piece from the front, base and any marks, and the app suggests the likely material, era and estimated value range. For more photo tips, see our <a href="https://antiqueidentifier.site/blog/identify-antiques-by-photo-step-by-step">step-by-step photo identification guide</a>.</p>
+
+      <h3>Ready to Identify Your Antiques?</h3>
+      <p>Download Relico now and start discovering the hidden value in your treasures.</p>
+      <p><a href="https://apps.apple.com/lk/app/antique-identifier-relico/id6755323659">Download on the App Store</a> | <a href="https://play.google.com/store/apps/details?id=com.circularx.antiqueidapp&pcampaignid=web_share">Get it on Google Play</a></p>
+    `
   }
 ];
 

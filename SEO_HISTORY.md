@@ -69,3 +69,7 @@ Cadence: 1 article / 2 days. Check this file first to avoid cannibalization and 
 ## 2026-12-07
 | 2026-12-07 | how-to-identify-antique-cameras-guide | how to identify antique cameras | Cameras | ~1,570 words, 2 tables, checklist, FAQ x5, links to is-something-antique, marks-decoding, real-vs-fake, valuation, clocks. Added to collectibles cluster. Image generator was at capacity, so a hand-coded SVG engraving-style plate is used (public/blog/how-to-identify-antique-cameras.svg); replace with custom art later. |
 - Backlog next: Sri Lanka/South Asia antiques, antique glass bottles, vintage watches, antique silverware patterns. Still no analytics access.
+
+## 2026-12-09
+| 2026-12-09 | antique-bronze-vs-brass-vs-copper-how-to-tell | antique bronze vs brass vs copper | Metalwork | ~1,350 words, comparison table, home tests, spelter warning, regional section, FAQ x5, 4 internal links. Custom SVG engraving. New category (metalwork). |
+- Backlog next: pocket watches, Sri Lanka/South Asia colonial & Dutch-era antiques, antique glass vs crystal. Still no analytics access.
