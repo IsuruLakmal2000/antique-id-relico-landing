@@ -3298,6 +3298,118 @@ const baseBlogPosts: BlogPost[] = [
       <p>Download Relico now and start discovering the hidden value in your treasures.</p>
       <p><a href="https://apps.apple.com/lk/app/antique-identifier-relico/id6755323659">Download on the App Store</a> | <a href="https://play.google.com/store/apps/details?id=com.circularx.antiqueidapp&pcampaignid=web_share">Get it on Google Play</a></p>
     `
+  },
+  {
+    id: "24",
+    title: "How to Identify Antique Pocket Watches: Maker, Hallmarks and Age",
+    slug: "how-to-identify-antique-pocket-watches-guide",
+    excerpt: "Identify an antique pocket watch by reading the movement, serial number, case hallmarks and dial. Learn key-wind vs stem-wind dating, gold-filled marks and what affects value.",
+    author: "Relico Editorial Team",
+    date: "December 19, 2026",
+    readTime: "9 min read",
+    category: "Horology",
+    imageUrl: "/blog/how-to-identify-antique-pocket-watches.svg",
+    content: `
+      <h2>How Do You Identify an Antique Pocket Watch?</h2>
+      <p><strong>You identify an antique pocket watch by reading the movement, the case marks and the dial together: the maker's name and serial number on the movement, the hallmark or "gold-filled" stamp in the case, and the construction of the dial and hands.</strong> Those three areas will usually tell you the country, the approximate decade and whether the case is solid precious metal or plated.</p>
+      <p>Pocket watches were the dominant way to carry time from the 1500s until wristwatches took over after the First World War. That long production run means millions survive, from humble American railroad watches to Swiss repeaters worth tens of thousands. This guide gives you a repeatable method to place yours. For clocks that sit on a shelf or wall, see our <a href="https://antiqueidentifier.site/blog/how-to-identify-antique-clocks-guide">antique clocks identification guide</a>.</p>
+      <blockquote>Quick rule: open the back case, then the dust cover. The serial number, the maker's name and the jewel count are almost always engraved on the movement, and they are the fastest route to a date.</blockquote>
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Antique engraving of an open-faced pocket watch with chain, alongside a separate movement and key"><title>Plate: The Pocket Watch and Its Movement</title><defs><pattern id="pwh" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#5a3d22" stroke-width="1.2" opacity=".5"/></pattern><radialGradient id="pwp" cx="50%" cy="45%" r="75%"><stop offset="0" stop-color="#f1e3c4"/><stop offset="1" stop-color="#d4b98a"/></radialGradient></defs><rect width="1200" height="675" fill="url(#pwp)"/><rect x="30" y="30" width="1140" height="615" fill="none" stroke="#5a3d22" stroke-width="4"/><rect x="42" y="42" width="1116" height="591" fill="none" stroke="#5a3d22" stroke-width="1.5"/><g stroke="#3b2814" stroke-width="3"><circle cx="400" cy="360" r="190" fill="#c9a76f"/><circle cx="400" cy="360" r="190" fill="url(#pwh)"/><circle cx="400" cy="360" r="160" fill="#f6ecd2"/><rect x="380" y="140" width="40" height="40" rx="6" fill="#b88a4a"/><circle cx="400" cy="108" r="30" fill="none" stroke-width="6"/><path d="M400 78 C500 30 640 40 700 90" fill="none" stroke-width="4" stroke-dasharray="10 6"/></g><g stroke="#3b2814" stroke-width="3" fill="none"><circle cx="400" cy="360" r="120"/><path d="M400 360 L400 260 M400 360 L470 400" stroke-width="6"/><circle cx="400" cy="360" r="8" fill="#3b2814"/></g><g font-family="Georgia,serif" font-size="26" fill="#3b2814" text-anchor="middle"><text x="400" y="216">XII</text><text x="400" y="520">VI</text><text x="548" y="370">III</text><text x="252" y="370">IX</text></g><g stroke="#3b2814" stroke-width="3"><circle cx="880" cy="400" r="150" fill="#b88a4a"/><circle cx="880" cy="400" r="150" fill="url(#pwh)"/><circle cx="880" cy="400" r="70" fill="none"/><circle cx="880" cy="400" r="30" fill="#d6b987"/><circle cx="820" cy="340" r="14" fill="#b5703f"/><circle cx="940" cy="350" r="14" fill="#b5703f"/><circle cx="930" cy="460" r="14" fill="#b5703f"/><circle cx="830" cy="470" r="14" fill="#b5703f"/></g><text x="880" y="600" text-anchor="middle" font-family="Georgia,serif" font-size="24" font-style="italic" fill="#3b2814">Movement, jewels and serial number</text><text x="600" y="95" text-anchor="middle" font-family="Georgia,serif" font-size="34" fill="#3b2814" dy="-20">Plate: The Pocket Watch and Its Movement</text></svg>
+
+      <h2>Step 1: Check the Movement for Maker and Serial Number</h2>
+      <p><strong>The movement is the mechanical engine of the watch, and it carries the most reliable identification data.</strong> Open the hinged back cover (and the inner dust cover, if present) to see the plates, wheels and jewels. Look for a maker's name, a place of manufacture, a serial number and the number of jewels, often written as "15 Jewels" or "17J".</p>
+      <p>American makers such as Waltham, Elgin, Hamilton and Illinois published serial number ranges that map to production years. A Waltham movement numbered around 1,000,000, for example, dates to the early 1870s, while numbers above 20,000,000 point to the 1910s and later. Swiss and English watches often carry fewer reference tables, but the maker's name plus the case hallmark can still narrow the date.</p>
+      <ul>
+        <li><strong>Jewel count:</strong> 7 to 11 jewels suggests a basic watch, 15 to 17 is standard quality, and 19 to 23 marks high-grade railroad or presentation watches.</li>
+        <li><strong>Adjustments:</strong> engravings such as "Adjusted to 5 Positions" or "Temperature" indicate a better-quality movement.</li>
+        <li><strong>Bridge style:</strong> English fusee movements with a chain and cone are older than 1900, and are usually key-wound.</li>
+      </ul>
+
+      <h2>Step 2: Read the Case Marks and Hallmarks</h2>
+      <p><strong>A case hallmark is a small stamp that tells you the metal, the purity and often the city and year the case was assayed.</strong> This is how you separate a solid gold watch from a cheap gold-plated copy, and the difference in value can be a factor of fifty.</p>
+      <p>Check the inside of the back cover, the inner rim and the bow (the loop that holds the chain). You will usually need a loupe. If you also own silver or gold jewellery, our <a href="https://antiqueidentifier.site/blog/antique-jewelry-hallmarks-gold-marks-guide">antique jewelry hallmarks guide</a> explains the same purity numbers in more depth.</p>
+      <table>
+        <thead><tr><th>Mark</th><th>Meaning</th><th>Region and era</th></tr></thead>
+        <tbody>
+          <tr><td>0.925 or "Sterling"</td><td>92.5% silver</td><td>International, common 1850s onward</td></tr>
+          <tr><td>14K, 18K or 0.585, 0.750</td><td>Solid gold at 58.5% or 75%</td><td>US and continental Europe</td></tr>
+          <tr><td>Lion passant, leopard's head, date letter</td><td>English sterling silver, assay office and year</td><td>Britain, from 1544</td></tr>
+          <tr><td>"Gold filled" or "20 Year"</td><td>Thin gold layer bonded over base metal</td><td>US, 1890s to 1930s</td></tr>
+          <tr><td>"Rolled gold" or "Doublé"</td><td>Thinner plating, low intrinsic value</td><td>Britain and Switzerland, 1900s</td></tr>
+          <tr><td>Swiss bear or crowned head stamp</td><td>Swiss import or assay marks for gold and silver</td><td>Switzerland, from 1880</td></tr>
+        </tbody>
+      </table>
+      <p>For English silver cases, the date letter lets you pin the year exactly. Use our <a href="https://antiqueidentifier.site/blog/british-silver-date-letters-how-to-date-hallmarked-silver">British silver date letters guide</a> to decode it.</p>
+
+      <h2>Step 3: Examine the Dial, Hands and Crystal</h2>
+      <p><strong>The dial reveals both the era and whether the watch is original or "married" from parts of different watches.</strong> Early dials were enamel fired onto copper, giving a glossy white surface with fine hairlines when old. Later dials were stamped metal, painted, or printed with luminous radium paint after about 1910.</p>
+      <ul>
+        <li><strong>Enamel dials:</strong> hairline cracks are common and tolerated, but chips and re-painting reduce value.</li>
+        <li><strong>Roman numerals vs Arabic:</strong> Roman numerals dominate before 1890. Arabic numerals became popular for railroad watches after 1890 because they were easier to read.</li>
+        <li><strong>Hand styles:</strong> blued steel spade and Breguet "moon" hands suit the 1800s. Plain baton hands suggest the 20th century.</li>
+        <li><strong>Crystal:</strong> glass crystals are older. Acrylic crystals point to a later repair.</li>
+        <li><strong>Subsidiary seconds:</strong> a small seconds dial at six o'clock is a hallmark of American open-face watches. Hunter-case watches, where a lid covers the glass, often put it at three.</li>
+      </ul>
+
+      <h2>Open-Face, Hunter and Half-Hunter: Case Styles Dated</h2>
+      <p><strong>Pocket watch case style is a quick era clue: open-face cases have no front lid, hunter cases have a solid front cover, and half-hunters have a cover with a central window.</strong> Style depends on fashion and region, not just date.</p>
+      <p>Hunter cases protect the crystal and were favoured by farmers and riders in the 19th century. Open-face watches became more popular with railroad workers in North America after the 1880s, since the dial needed to be readable at a glance. Half-hunters were a transitional compromise, very popular in Britain from the 1850s to the 1890s.</p>
+
+      <h2>Key-Wind vs Stem-Wind: The Most Useful Dating Clue</h2>
+      <p><strong>Key-wound watches are generally older than about 1875, while stem-wound watches (wound with a crown) dominate afterwards.</strong> The two systems overlapped for a few decades, but a watch that needs a separate key to wind and set the hands was almost always made before 1880 in America and by about 1900 in Britain, where conservative makers kept the key-wind design longer.</p>
+      <p>Look at the winding arbor on the back of the movement. A small square post means a key. If the back shows no winding hole and the stem sits under the bow, it is stem-wound. English fusee watches, which use a small chain to even out the power of the mainspring, are usually key-wound and are most collectable in earlier examples from the 1700s to mid-1800s.</p>
+
+      <h2>Which Makers Command the Highest Prices?</h2>
+      <p><strong>Pocket watches by Patek Philippe, Vacheron Constantin, Audemars Piguet, Breguet and Lange command the highest prices, but strong regional makers can be valuable too.</strong> Grade, complications and condition matter more than gold weight alone.</p>
+      <ul>
+        <li><strong>Switzerland:</strong> Patek Philippe, Vacheron Constantin, Longines and Omega. Minute repeaters and perpetual calendars are the top prizes.</li>
+        <li><strong>United States:</strong> Hamilton 992B, Waltham Vanguard and Illinois Bunn Special were certified railroad watches, now prized by collectors.</li>
+        <li><strong>England:</strong> Dent, Frodsham and Barraud made chronometers, and many Liverpool and Coventry makers produced quality fusee watches.</li>
+        <li><strong>Germany:</strong> A. Lange and Söhne from Glashütte, whose three-quarter plate movements are very distinctive.</li>
+      </ul>
+      <p>For a broader pricing method that applies to any antique, read <a href="https://antiqueidentifier.site/blog/how-to-find-the-value-of-an-antique-expert-explained">how to find the value of an antique</a>.</p>
+
+      <h2>Pocket Watch Identification Checklist</h2>
+      <ul>
+        <li>Photograph the dial, back of the case, inside of the cover and the movement in good light.</li>
+        <li>Record the maker's name, serial number and jewel count from the movement.</li>
+        <li>Examine the case for hallmarks, karat stamps and "gold filled" marks with a loupe.</li>
+        <li>Check whether the watch is key-wind or stem-wind.</li>
+        <li>Compare the serial number against the maker's production table to get a date.</li>
+        <li>Check that the movement and case serial numbers match, if the case is numbered.</li>
+        <li>Note any repairs, replaced crystals or re-painted dials.</li>
+        <li>Do not over-wind the watch or force the crown if it seems stuck.</li>
+      </ul>
+
+      <h2>What Lowers the Value of an Antique Pocket Watch?</h2>
+      <p><strong>Replaced parts, re-finished dials, polished cases and non-matching movements lower the value of a pocket watch the most.</strong> Collectors prize originality, so a watch with honest wear and original parts usually outsells a "restored" one.</p>
+      <ul>
+        <li><strong>Married cases:</strong> movement and case from different watches, shown by mismatched serial numbers.</li>
+        <li><strong>Heavy polishing:</strong> wears away engraving and hallmarks.</li>
+        <li><strong>Swapped dials or hands:</strong> look for dial feet, scratches around the dial and mismatched hand colours.</li>
+        <li><strong>Rust or water damage:</strong> corroded plates and mainsprings are costly to repair.</li>
+      </ul>
+
+      <h2>Frequently Asked Questions</h2>
+      <h3>How can I tell how old my pocket watch is?</h3>
+      <p>Read the serial number on the movement and compare it against the maker's published production tables. If the case is silver or gold, the hallmark may carry a date letter that gives the exact year.</p>
+      <h3>Is my pocket watch solid gold?</h3>
+      <p>Look for a karat stamp such as 14K or 18K, or fineness numbers such as 0.585 or 0.750, inside the case. "Gold filled", "rolled gold" or "20 Year" marks mean the case is only plated.</p>
+      <h3>Are old pocket watches worth money?</h3>
+      <p>Many are worth between $50 and $300, but watches by top Swiss makers, railroad-grade American watches and complicated pieces with repeaters or calendars can reach thousands. Condition and originality drive the price.</p>
+      <h3>Should I have my antique pocket watch serviced before selling?</h3>
+      <p>Not always. A full service can cost more than it adds in value on a common watch. For a valuable piece, get a quote from a qualified watchmaker, and ask that original parts be kept.</p>
+      <h3>What does "17 jewels" mean?</h3>
+      <p>Jewels are synthetic rubies used as low-friction bearings in the movement. Seventeen is the standard count for a good-quality watch, with higher counts in premium railroad watches.</p>
+
+      <h2>Identify Your Pocket Watch With Relico</h2>
+      <p>Not sure what your watch is? Relico helps you start with confidence. Photograph the dial, the case marks and the movement, and the app suggests likely makers, eras and value ranges that you can then confirm against hallmarks and serial tables.</p>
+
+      <h3>Ready to Identify Your Antiques?</h3>
+      <p>Download Relico now and start discovering the hidden value in your treasures.</p>
+      <p><a href="https://apps.apple.com/lk/app/antique-identifier-relico/id6755323659">Download on the App Store</a> | <a href="https://play.google.com/store/apps/details?id=com.circularx.antiqueidapp&pcampaignid=web_share">Get it on Google Play</a></p>
+    `
   }
 ];
 

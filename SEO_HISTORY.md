@@ -73,3 +73,7 @@ Cadence: 1 article / 2 days. Check this file first to avoid cannibalization and 
 ## 2026-12-09
 | 2026-12-09 | antique-bronze-vs-brass-vs-copper-how-to-tell | antique bronze vs brass vs copper | Metalwork | ~1,350 words, comparison table, home tests, spelter warning, regional section, FAQ x5, 4 internal links. Custom SVG engraving. New category (metalwork). |
 - Backlog next: pocket watches, Sri Lanka/South Asia colonial & Dutch-era antiques, antique glass vs crystal. Still no analytics access.
+
+## 2026-12-19
+| 2026-12-19 | how-to-identify-antique-pocket-watches-guide | antique pocket watch identification | Horology | ~1,570 words, hallmark table, checklist, FAQ x5, 4 internal links (clocks, jewelry hallmarks, silver date letters, valuation). Custom SVG plate. |
+- Backlog next: Sri Lanka/South Asia colonial antiques, glass vs crystal, antique silverware patterns. Still no analytics access (10-day gap since last post).
