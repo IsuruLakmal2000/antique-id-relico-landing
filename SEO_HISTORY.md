@@ -77,3 +77,7 @@ Cadence: 1 article / 2 days. Check this file first to avoid cannibalization and 
 ## 2026-12-19
 | 2026-12-19 | how-to-identify-antique-pocket-watches-guide | antique pocket watch identification | Horology | ~1,570 words, hallmark table, checklist, FAQ x5, 4 internal links (clocks, jewelry hallmarks, silver date letters, valuation). Custom SVG plate. |
 - Backlog next: Sri Lanka/South Asia colonial antiques, glass vs crystal, antique silverware patterns. Still no analytics access (10-day gap since last post).
+
+## 2026-12-23
+| 2026-12-23 | dutch-colonial-sri-lanka-antiques-identification-guide | dutch colonial sri lanka antiques | Furniture/Regional | ~1,250 words, 2 tables, FAQ x5, 4 internal links (real-vs-fake, furniture styles, silver hallmarks, marks decoding, valuation). Custom SVG plate. Regional niche tied to Sri Lanka app store market; low competition. |
+- Backlog next: glass vs crystal, antique silverware patterns, South Asian brass/lac. Still no analytics access; monitor Search Console for this niche as a signal.

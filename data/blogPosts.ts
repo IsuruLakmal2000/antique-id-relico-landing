@@ -3410,6 +3410,114 @@ const baseBlogPosts: BlogPost[] = [
       <p>Download Relico now and start discovering the hidden value in your treasures.</p>
       <p><a href="https://apps.apple.com/lk/app/antique-identifier-relico/id6755323659">Download on the App Store</a> | <a href="https://play.google.com/store/apps/details?id=com.circularx.antiqueidapp&pcampaignid=web_share">Get it on Google Play</a></p>
     `
+  },
+  {
+    id: "25",
+    title: "Dutch Colonial and Sri Lankan Antiques: How to Identify Calamander, Silver and Period Furniture",
+    slug: "dutch-colonial-sri-lanka-antiques-identification-guide",
+    excerpt: "Identify Dutch colonial and Sri Lankan antiques by wood (calamander, ebony, satinwood), joinery, silver marks and Kandyan craft. Includes a wood table, dating steps and value factors.",
+    author: "Relico Editorial Team",
+    date: "December 23, 2026",
+    readTime: "9 min read",
+    category: "Furniture",
+    imageUrl: "/blog/dutch-colonial-sri-lanka-antiques.svg",
+    content: `
+      <h2>How Do You Identify Dutch Colonial and Sri Lankan Antiques?</h2>
+      <p><strong>You identify Dutch colonial antiques from Sri Lanka by checking the wood (calamander, ebony, satinwood, jak or teak), the joinery and the design details such as caned panels, bulbous turned legs and ornate carved crests.</strong> Furniture and silver made in Ceylon between the 1640s and the 1800s blends Dutch, Portuguese, Indian and local craft traditions, so it looks different from European originals made at the same time.</p>
+      <p>Ceylon was under Dutch East India Company (VOC) control from about 1658 to 1796, followed by British rule until 1948. Each period left recognisable fingerprints on furniture, silver, ceramics and jewellery. This guide gives you a practical method to date and authenticate pieces from Sri Lanka and the wider South Asian colonial trade.</p>
+      <blockquote>Quick rule: if a piece is made of dense, dark, finely striped wood with a cane panel and hand-cut joints, check calamander, ebony and satinwood first. Machine-cut screws and plywood backs point to a 20th-century reproduction.</blockquote>
+
+      <h2>What Is Dutch Colonial Style in Sri Lanka?</h2>
+      <p><strong>Dutch colonial style is the furniture and decorative art made in Ceylon during VOC rule, combining Dutch Baroque shapes with tropical hardwoods and Asian craftsmanship.</strong> Local carpenters copied Dutch chairs, cabinets and chests but used native timber and added cane, which suited the humid climate.</p>
+      <ul>
+        <li><strong>Caned seats and backs:</strong> woven rattan cane in an open hexagonal weave rather than upholstery.</li>
+        <li><strong>Turned legs and stretchers:</strong> bulbous, baluster or spiral-turned legs joined by stretchers.</li>
+        <li><strong>Carved crests:</strong> floral, shell or scroll carving on the top rail, often with pierced work.</li>
+        <li><strong>Heavy proportions:</strong> thick timbers and substantial chests, almirahs (wardrobes) and "plantation" chairs with long arms.</li>
+        <li><strong>Brass hardware:</strong> hand-forged hinges, lock plates and handles.</li>
+      </ul>
+
+      <h2>Which Woods Are Used in Ceylon Antique Furniture?</h2>
+      <p><strong>The classic Ceylonese cabinet woods are calamander, ebony, satinwood, jak (jackfruit), nedun and teak.</strong> Identifying the timber is often the fastest way to confirm a South Asian origin.</p>
+      <table>
+        <thead><tr><th>Wood</th><th>Appearance</th><th>Typical use</th></tr></thead>
+        <tbody>
+          <tr><td>Calamander</td><td>Chocolate-brown with black stripes, very hard, polishes to a shine</td><td>Cabinets, desks, tables; prized by collectors</td></tr>
+          <tr><td>Ceylon ebony</td><td>Jet black, dense, sometimes with brown streaks</td><td>Chairs, inlay, turned details</td></tr>
+          <tr><td>Satinwood</td><td>Pale golden with a satin shimmer</td><td>Fine cabinets, veneers, boxes</td></tr>
+          <tr><td>Jak</td><td>Yellow turning to deep brown with age</td><td>Everyday chairs, beds, chests</td></tr>
+          <tr><td>Teak</td><td>Golden-brown, oily to the touch</td><td>Large chests, doors, outdoor furniture</td></tr>
+        </tbody>
+      </table>
+      <p>Calamander in particular became scarce through heavy felling, which is why genuine examples are valued so highly and why many 20th-century pieces are stained to imitate it.</p>
+
+      <h2>How Can You Tell Genuine Colonial Furniture From a Reproduction?</h2>
+      <p><strong>Genuine colonial furniture shows hand tool marks, wooden pegs, uneven surfaces and wear in logical places, while reproductions show uniform machine cuts and modern fasteners.</strong> Apply the same principles used in our guide to <a href="https://antiqueidentifier.site/blog/how-to-identify-real-vs-fake-antiques">telling real antiques from fakes</a>.</p>
+      <ul>
+        <li>Look inside drawers and under seats for saw marks that are slightly irregular, not perfectly parallel.</li>
+        <li>Check joints: hand-cut dovetails vary in size, while machine dovetails are identical.</li>
+        <li>Find the fasteners: slotted, hand-filed screws and wooden pegs are older than Phillips-head screws.</li>
+        <li>Examine the wear: arms, feet and stretchers should be polished by use, not artificially distressed.</li>
+        <li>Check the colour under the surface: genuine calamander is dark throughout, not a surface stain.</li>
+        <li>Smell the wood: old tropical hardwoods keep a faint, dry resin scent, while fresh varnish smells chemical.</li>
+      </ul>
+      <p>For broader period recognition, pair this with our guide to <a href="https://antiqueidentifier.site/blog/how-to-identify-antique-furniture-styles">identifying antique furniture styles</a>.</p>
+
+      <h2>What Marks Are Found on Colonial Silver From Ceylon and South Asia?</h2>
+      <p><strong>Colonial silver from South Asia often carries maker's marks, not full British-style hallmarks, and many pieces carry only a local silversmith's stamp.</strong> Dutch-era silver may bear a VOC-related mark or a Dutch town mark, while British-era pieces may carry British hallmarks if they were imported or assayed.</p>
+      <table>
+        <thead><tr><th>Period</th><th>Typical marking</th><th>Notes</th></tr></thead>
+        <tbody>
+          <tr><td>Dutch era (c. 1658-1796)</td><td>Maker's initials, occasionally Dutch town marks</td><td>Rare; most pieces unmarked</td></tr>
+          <tr><td>Early British era (1796-1850)</td><td>Local maker's stamp, sometimes "SILVER" or a lion-like mark</td><td>Quality varies; test the metal</td></tr>
+          <tr><td>Late colonial (1850-1948)</td><td>Maker's mark, retailer's name, "STERLING" on imports</td><td>Kandyan and Colombo silver often heavily chased</td></tr>
+          <tr><td>Post-1948</td><td>Maker stamps, often 800 or 925</td><td>Tourist pieces common</td></tr>
+        </tbody>
+      </table>
+      <p>If you find European marks, read them with our guides to <a href="https://antiqueidentifier.site/blog/antique-silver-hallmarks-explained">antique silver hallmarks</a> and the <a href="https://antiqueidentifier.site/blog/antique-marks-and-symbols-decoding-guide">marks and symbols decoding guide</a>.</p>
+
+      <h2>What Is Kandyan Craft and How Does It Differ?</h2>
+      <p><strong>Kandyan craft is the art of the hill-country Kingdom of Kandy, which stayed independent until 1815 and developed its own style of silver, ivory-free carving, lacquerwork and brass.</strong> It is distinct from the coastal Dutch and Portuguese influence.</p>
+      <ul>
+        <li><strong>Silver and brass:</strong> betel boxes, lamps and ceremonial objects with dense floral and scroll chasing.</li>
+        <li><strong>Lacquerwork:</strong> turned wooden objects coated with coloured lac in bands of red, yellow and black.</li>
+        <li><strong>Carved wood:</strong> temple doors, pillars and cabinets with lotus and makara (mythical creature) motifs.</li>
+        <li><strong>Jewellery:</strong> gold and gem-set pieces with granulation and filigree.</li>
+      </ul>
+
+      <h2>How Do You Date Colonial Antiques From South Asia?</h2>
+      <p><strong>You date colonial South Asian antiques by combining wood species, construction method, hardware and design influences.</strong> Because few pieces are signed, a cluster of small clues is more reliable than a single mark.</p>
+      <ol>
+        <li>Identify the timber and check whether it is the same throughout the piece.</li>
+        <li>Check joinery and fasteners for hand work versus machine work.</li>
+        <li>Look at the style: heavy Baroque lines suggest the 1700s, while neoclassical and Regency shapes suggest the early 1800s.</li>
+        <li>Examine the hardware: hand-forged brass is earlier than stamped brass.</li>
+        <li>Look at provenance: old labels, shipping marks or family records add weight.</li>
+      </ol>
+
+      <h2>What Is Colonial Era Ceylon Furniture Worth?</h2>
+      <p><strong>Value depends on wood, age, condition and provenance: common jak or teak pieces often sell for a few hundred dollars, while documented calamander and ebony cabinets can reach thousands.</strong> Auction houses in London, Amsterdam and Colombo regularly sell Dutch colonial furniture, and prices rise with originality.</p>
+      <p>Original surface, intact caning, matching hardware and documented provenance add value. Heavy restoration, replaced legs and modern varnish reduce it. For a general method, see our <a href="https://antiqueidentifier.site/blog/how-much-is-my-antique-worth-complete-valuation-guide-2026">complete antique valuation guide</a>.</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <h3>What is calamander wood?</h3>
+      <p>Calamander is a rare, hard Ceylon timber with chocolate-brown and black striping. It was used for fine furniture in the Dutch and British periods and is now rare and prized.</p>
+      <h3>How can I tell if my chair is Dutch colonial?</h3>
+      <p>Look for a caned seat or back, turned legs, hand-cut joints, tropical hardwood and carved crest rails. Then check for modern screws or machine cuts that indicate a later copy.</p>
+      <h3>Is Sri Lankan antique furniture valuable?</h3>
+      <p>It can be. Common jak and teak pieces are modestly priced, but calamander, ebony and documented Dutch-era pieces are sought after by collectors worldwide.</p>
+      <h3>Does Ceylon silver have hallmarks?</h3>
+      <p>Often not in the British sense. Many pieces carry only a maker's stamp, and some have no marks at all, so metal testing and style assessment are important.</p>
+      <h3>Can I export antiques from Sri Lanka?</h3>
+      <p>Objects over 50 years old can need an export permit from the Department of Archaeology. Check current rules before buying or shipping, and keep your receipts.</p>
+
+      <h2>Identify Your Colonial Antique With Relico</h2>
+      <p>Not sure whether your chair, cabinet or silver piece is truly colonial? Relico helps you start with confidence. Photograph the piece, the joinery and any marks, and the app suggests likely styles, eras and value ranges that you can then confirm against the checks above.</p>
+
+      <h3>Ready to Identify Your Antiques?</h3>
+      <p>Download Relico now and start discovering the hidden value in your treasures.</p>
+      <p><a href="https://apps.apple.com/lk/app/antique-identifier-relico/id6755323659">Download on the App Store</a> | <a href="https://play.google.com/store/apps/details?id=com.circularx.antiqueidapp&pcampaignid=web_share">Get it on Google Play</a></p>
+    `
   }
 ];
 
